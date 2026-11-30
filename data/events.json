@@ -1,5 +1,19 @@
 [
  {
+  "tid": "2026-11-29T06:50",
+  "typ": "in",
+  "id": "spec-GULD-5m-S-859511",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +17 kr, P(E>0) 0.99, n 11, riktning 91 %"
+ },
+ {
+  "tid": "2026-11-29T06:50",
+  "typ": "ut",
+  "id": "trend-GULD-5m-S-965337",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
   "tid": "2026-11-28T06:50",
   "typ": "in",
   "id": "trendL-SILVER-15m-S-113664",
