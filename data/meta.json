@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T05:00",
+ "uppdaterad": "2026-12-01T05:00",
  "konton": {
   "godis": "Godispåsen",
   "basen": "Basen",
@@ -19,12 +19,12 @@
   "1m": 21
  },
  "saldo": {
-  "godis": 3644.94,
-  "basen": 4020.28,
+  "godis": 3270.72,
+  "basen": 3604.48,
   "hink": 7.76
  },
  "svept": 444.75,
- "total": 8109.97,
+ "total": 7319.95,
  "malHink": 10000.0,
  "mal100k": 100000.0,
  "mal1m": 1000000.0
