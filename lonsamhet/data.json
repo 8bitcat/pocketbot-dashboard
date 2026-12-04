@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T05:00",
+ "uppdaterad": "2026-12-04T05:00",
  "fel": [],
  "rader": {
   "drift": {
@@ -124,13 +124,19 @@
      "kr": 154,
      "n": 30,
      "kum": 3801
+    },
+    {
+     "d": "2026-12-03",
+     "kr": 269,
+     "n": 37,
+     "kum": 4070
     }
    ],
-   "kr": 3801,
-   "n": 380,
-   "E": 10.0,
-   "plusdagar": 14,
-   "dagar": 20
+   "kr": 4070,
+   "n": 417,
+   "E": 9.8,
+   "plusdagar": 15,
+   "dagar": 21
   },
   "katalogen": {
    "namn": "Katalogen",
@@ -179,88 +185,94 @@
     },
     {
      "d": "2026-11-16",
-     "kr": 1572,
-     "n": 809,
-     "kum": 21532
+     "kr": 2110,
+     "n": 789,
+     "kum": 22070
     },
     {
      "d": "2026-11-17",
-     "kr": 20751,
-     "n": 850,
-     "kum": 42283
+     "kr": 20251,
+     "n": 831,
+     "kum": 42321
     },
     {
      "d": "2026-11-18",
-     "kr": -1949,
-     "n": 403,
-     "kum": 40334
+     "kr": -2770,
+     "n": 376,
+     "kum": 39552
     },
     {
      "d": "2026-11-19",
-     "kr": 14602,
-     "n": 561,
-     "kum": 54936
+     "kr": 14436,
+     "n": 560,
+     "kum": 53988
     },
     {
      "d": "2026-11-20",
-     "kr": 10807,
-     "n": 580,
-     "kum": 65743
+     "kr": 10920,
+     "n": 576,
+     "kum": 64907
     },
     {
      "d": "2026-11-23",
-     "kr": 9020,
-     "n": 1066,
-     "kum": 74763
+     "kr": 9105,
+     "n": 1061,
+     "kum": 74013
     },
     {
      "d": "2026-11-24",
-     "kr": 7851,
-     "n": 456,
-     "kum": 82614
+     "kr": 8053,
+     "n": 452,
+     "kum": 82065
     },
     {
      "d": "2026-11-25",
      "kr": 9490,
      "n": 402,
-     "kum": 92104
+     "kum": 91555
     },
     {
      "d": "2026-11-26",
      "kr": 4210,
      "n": 489,
-     "kum": 96314
+     "kum": 95765
     },
     {
      "d": "2026-11-27",
-     "kr": 2954,
-     "n": 578,
-     "kum": 99268
+     "kr": 4007,
+     "n": 572,
+     "kum": 99772
     },
     {
      "d": "2026-11-30",
-     "kr": 4530,
-     "n": 514,
-     "kum": 103798
+     "kr": 3921,
+     "n": 503,
+     "kum": 103693
     },
     {
      "d": "2026-12-01",
-     "kr": 7099,
-     "n": 583,
-     "kum": 110897
+     "kr": 7185,
+     "n": 565,
+     "kum": 110878
     },
     {
      "d": "2026-12-02",
-     "kr": -6880,
-     "n": 594,
-     "kum": 104017
+     "kr": -4435,
+     "n": 559,
+     "kum": 106443
+    },
+    {
+     "d": "2026-12-03",
+     "kr": -5837,
+     "n": 534,
+     "kum": 100607
     }
    ],
-   "kr": 104017,
-   "n": 11231,
-   "E": 9.3,
+   "kr": 100607,
+   "n": 11615,
+   "E": 8.7,
    "plusdagar": 15,
-   "dagar": 20
+   "dagar": 21
   },
   "slump": {
    "namn": "Lotten",
@@ -384,16 +396,22 @@
      "kr": -1399,
      "n": 31,
      "kum": -1673
+    },
+    {
+     "d": "2026-12-03",
+     "kr": 77,
+     "n": 12,
+     "kum": -1596
     }
    ],
-   "kr": -1673,
-   "n": 298,
-   "E": -5.6,
-   "plusdagar": 10,
-   "dagar": 20
+   "kr": -1596,
+   "n": 310,
+   "E": -5.1,
+   "plusdagar": 11,
+   "dagar": 21
   }
  },
- "senasteDag": "2026-12-02",
+ "senasteDag": "2026-12-03",
  "registrerad": "2026-11-05",
  "utforskning": [
   {
@@ -415,17 +433,17 @@
   {
    "id": "katalogen",
    "namn": "Katalogen",
-   "kant": 4.7,
-   "t": 0.85,
-   "brus": 11.0,
+   "kant": 4.9,
+   "t": 0.89,
+   "brus": 11.1,
    "dagar": 9
   },
   {
    "id": "katalogenFF",
    "namn": "Alla godkända (korgen)",
-   "kant": 15.9,
-   "t": 2.02,
-   "brus": 21.3,
+   "kant": 16.3,
+   "t": 2.09,
+   "brus": 21.0,
    "dagar": 9
   }
  ],
@@ -439,15 +457,15 @@
    "mot": "drift",
    "motNamn": "kostnaden 1,6",
    "neutral": true,
-   "dagarMedAff": 6,
+   "dagarMedAff": 7,
    "dagarKrav": 10,
-   "dagarGatt": 6,
-   "delta": -1.4,
-   "t": -0.32,
-   "p": 0.6194,
+   "dagarGatt": 7,
+   "delta": 0.7,
+   "t": -0.11,
+   "p": 0.5414,
    "krav": 0.025,
-   "E": 6.7,
-   "aff": 673,
+   "E": 5.2,
+   "aff": 779,
    "vinnare": false,
    "tidigast": "2026-12-08",
    "perDag": [
@@ -473,13 +491,18 @@
     },
     {
      "d": "2026-12-01",
-     "E": 4.7,
-     "Em": -8.4
+     "E": 4.6,
+     "Em": -8.5
     },
     {
      "d": "2026-12-02",
-     "E": 2.7,
-     "Em": 29.3
+     "E": 5.0,
+     "Em": 31.6
+    },
+    {
+     "d": "2026-12-03",
+     "E": -7.1,
+     "Em": 11.1
     }
    ],
    "ny": true
@@ -493,15 +516,15 @@
    "mot": "drift",
    "motNamn": "kostnaden 1,6",
    "neutral": true,
-   "dagarMedAff": 3,
+   "dagarMedAff": 4,
    "dagarKrav": 10,
-   "dagarGatt": 6,
-   "delta": -51.2,
-   "t": -1.37,
-   "p": 0.8481,
+   "dagarGatt": 7,
+   "delta": -18.1,
+   "t": -0.46,
+   "p": 0.6615,
    "krav": 0.0016,
-   "E": -29.7,
-   "aff": 7,
+   "E": 15.8,
+   "aff": 16,
    "vinnare": false,
    "tidigast": "2026-12-08",
    "perDag": [
@@ -534,6 +557,11 @@
      "d": "2026-12-02",
      "E": null,
      "Em": null
+    },
+    {
+     "d": "2026-12-03",
+     "E": 51.3,
+     "Em": 81.2
     }
    ],
    "ny": true
@@ -547,22 +575,27 @@
    "mot": "drift",
    "motNamn": "kostnaden 1,6",
    "neutral": true,
-   "dagarMedAff": 1,
+   "dagarMedAff": 2,
    "dagarKrav": 10,
-   "dagarGatt": 1,
-   "delta": 2.0,
+   "dagarGatt": 2,
+   "delta": -2.4,
    "t": null,
    "p": null,
    "krav": 0.0016,
-   "E": -11.6,
-   "aff": 594,
+   "E": -9.4,
+   "aff": 1093,
    "vinnare": false,
    "tidigast": "2026-12-15",
    "perDag": [
     {
      "d": "2026-12-02",
-     "E": -11.6,
-     "Em": 2.0
+     "E": -7.9,
+     "Em": 5.3
+    },
+    {
+     "d": "2026-12-03",
+     "E": -10.9,
+     "Em": -10.1
     }
    ],
    "ny": true
@@ -576,22 +609,27 @@
    "mot": "drift",
    "motNamn": "kostnaden 1,6",
    "neutral": true,
-   "dagarMedAff": 1,
+   "dagarMedAff": 2,
    "dagarKrav": 10,
-   "dagarGatt": 1,
-   "delta": 19.1,
+   "dagarGatt": 2,
+   "delta": 11.7,
    "t": null,
    "p": null,
    "krav": 0.0016,
-   "E": -8.1,
-   "aff": 127,
+   "E": -8.4,
+   "aff": 210,
    "vinnare": false,
    "tidigast": "2026-12-15",
    "perDag": [
     {
      "d": "2026-12-02",
-     "E": -8.1,
-     "Em": 19.1
+     "E": -5.5,
+     "Em": 21.8
+    },
+    {
+     "d": "2026-12-03",
+     "E": -12.7,
+     "Em": 1.6
     }
    ],
    "ny": true
@@ -605,22 +643,27 @@
    "mot": "drift",
    "motNamn": "kostnaden 1,6",
    "neutral": true,
-   "dagarMedAff": 1,
+   "dagarMedAff": 2,
    "dagarKrav": 10,
-   "dagarGatt": 1,
-   "delta": 29.0,
+   "dagarGatt": 2,
+   "delta": 22.4,
    "t": null,
    "p": null,
    "krav": 0.0016,
-   "E": 2.2,
-   "aff": 133,
+   "E": -0.2,
+   "aff": 235,
    "vinnare": false,
    "tidigast": "2026-12-15",
    "perDag": [
     {
      "d": "2026-12-02",
-     "E": 2.2,
-     "Em": 29.0
+     "E": 4.8,
+     "Em": 31.7
+    },
+    {
+     "d": "2026-12-03",
+     "E": -6.6,
+     "Em": 13.2
     }
    ],
    "ny": true
@@ -634,15 +677,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 7,
+   "dagarMedAff": 8,
    "dagarKrav": 10,
-   "dagarGatt": 7,
-   "delta": -32.8,
-   "t": -1.64,
-   "p": 0.9235,
+   "dagarGatt": 8,
+   "delta": -26.1,
+   "t": -1.4,
+   "p": 0.8978,
    "krav": 0.0016,
-   "E": -18.1,
-   "aff": 47,
+   "E": -8.0,
+   "aff": 60,
    "vinnare": false,
    "tidigast": "2026-12-07",
    "perDag": [
@@ -680,6 +723,11 @@
      "d": "2026-12-02",
      "E": -7.5,
      "Em": 23.7
+    },
+    {
+     "d": "2026-12-03",
+     "E": 28.4,
+     "Em": 56.4
     }
    ],
    "ny": true
@@ -693,15 +741,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 8,
+   "dagarMedAff": 9,
    "dagarKrav": 10,
-   "dagarGatt": 10,
-   "delta": 21.8,
-   "t": 1.02,
-   "p": 0.1702,
+   "dagarGatt": 11,
+   "delta": 17.7,
+   "t": 0.92,
+   "p": 0.1924,
    "krav": 0.0016,
-   "E": 2.4,
-   "aff": 73,
+   "E": 0.8,
+   "aff": 86,
    "vinnare": false,
    "tidigast": "2026-12-02",
    "perDag": [
@@ -754,6 +802,11 @@
      "d": "2026-12-02",
      "E": -84.7,
      "Em": -56.2
+    },
+    {
+     "d": "2026-12-03",
+     "E": -7.9,
+     "Em": 22.0
     }
    ],
    "ny": true
@@ -769,7 +822,7 @@
    "neutral": false,
    "dagarMedAff": 10,
    "dagarKrav": 10,
-   "dagarGatt": 10,
+   "dagarGatt": 11,
    "delta": 16.9,
    "t": 1.29,
    "p": 0.1148,
@@ -828,6 +881,11 @@
      "d": "2026-12-02",
      "E": 21.0,
      "Em": 34.7
+    },
+    {
+     "d": "2026-12-03",
+     "E": null,
+     "Em": null
     }
    ],
    "ny": true
@@ -841,15 +899,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 10,
+   "dagarMedAff": 11,
    "dagarKrav": 10,
-   "dagarGatt": 10,
-   "delta": 20.5,
-   "t": 1.15,
-   "p": 0.1399,
+   "dagarGatt": 11,
+   "delta": 19.9,
+   "t": 1.23,
+   "p": 0.123,
    "krav": 0.0016,
-   "E": 14.6,
-   "aff": 179,
+   "E": 15.4,
+   "aff": 205,
    "vinnare": false,
    "tidigast": "2026-12-02",
    "perDag": [
@@ -896,12 +954,17 @@
     {
      "d": "2026-12-01",
      "E": 6.4,
-     "Em": 13.5
+     "Em": 13.4
     },
     {
      "d": "2026-12-02",
      "E": 18.9,
      "Em": 35.0
+    },
+    {
+     "d": "2026-12-03",
+     "E": 21.0,
+     "Em": 18.9
     }
    ],
    "ny": true
@@ -915,15 +978,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 13,
+   "dagarMedAff": 14,
    "dagarKrav": 10,
-   "dagarGatt": 15,
-   "delta": -16.4,
-   "t": -0.93,
-   "p": 0.814,
+   "dagarGatt": 16,
+   "delta": -17.7,
+   "t": -1.08,
+   "p": 0.8505,
    "krav": 0.0016,
-   "E": 15.5,
-   "aff": 170,
+   "E": 11.5,
+   "aff": 187,
    "vinnare": false,
    "tidigast": "2026-11-25",
    "perDag": [
@@ -1001,6 +1064,11 @@
      "d": "2026-12-02",
      "E": -49.9,
      "Em": -22.7
+    },
+    {
+     "d": "2026-12-03",
+     "E": -28.3,
+     "Em": 6.8
     }
    ],
    "ny": false
@@ -1014,22 +1082,22 @@
    "mot": "katalogen",
    "motNamn": "katalogen",
    "neutral": false,
-   "dagarMedAff": 7,
+   "dagarMedAff": 8,
    "dagarKrav": 10,
-   "dagarGatt": 7,
+   "dagarGatt": 8,
    "delta": -0.0,
-   "t": -0.39,
-   "p": 0.6463,
+   "t": -0.45,
+   "p": 0.6669,
    "krav": 0.0016,
-   "E": 8.2,
-   "aff": 3657,
+   "E": 6.7,
+   "aff": 4117,
    "vinnare": false,
    "tidigast": "2026-12-07",
    "perDag": [
     {
      "d": "2026-11-24",
-     "E": 17.2,
-     "Em": 9.5
+     "E": 17.8,
+     "Em": 10.2
     },
     {
      "d": "2026-11-25",
@@ -1043,23 +1111,28 @@
     },
     {
      "d": "2026-11-27",
-     "E": 5.1,
-     "Em": 2.9
+     "E": 7.0,
+     "Em": 4.3
     },
     {
      "d": "2026-11-30",
-     "E": 8.8,
-     "Em": 2.7
+     "E": 7.8,
+     "Em": 2.2
     },
     {
      "d": "2026-12-01",
-     "E": 12.2,
-     "Em": 7.6
+     "E": 12.7,
+     "Em": 7.9
     },
     {
      "d": "2026-12-02",
-     "E": -11.5,
-     "Em": 2.0
+     "E": -7.9,
+     "Em": 5.3
+    },
+    {
+     "d": "2026-12-03",
+     "E": -10.9,
+     "Em": -10.1
     }
    ],
    "ny": true
@@ -1073,15 +1146,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 19,
+   "dagarMedAff": 20,
    "dagarKrav": 10,
-   "dagarGatt": 20,
+   "dagarGatt": 21,
    "delta": 0.2,
    "t": 0.03,
    "p": 0.4888,
    "krav": 0.0016,
-   "E": 9.2,
-   "aff": 291,
+   "E": 9.0,
+   "aff": 328,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1184,6 +1257,11 @@
      "d": "2026-12-02",
      "E": 5.1,
      "Em": 17.5
+    },
+    {
+     "d": "2026-12-03",
+     "E": 7.3,
+     "Em": -10.6
     }
    ],
    "ny": false
@@ -1197,15 +1275,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 20,
+   "dagarMedAff": 21,
    "dagarKrav": 10,
-   "dagarGatt": 20,
-   "delta": 5.0,
-   "t": 0.52,
-   "p": 0.3053,
+   "dagarGatt": 21,
+   "delta": 4.2,
+   "t": 0.46,
+   "p": 0.3249,
    "krav": 0.0016,
-   "E": 12.9,
-   "aff": 330,
+   "E": 11.7,
+   "aff": 357,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1308,6 +1386,11 @@
      "d": "2026-12-02",
      "E": 5.1,
      "Em": 17.5
+    },
+    {
+     "d": "2026-12-03",
+     "E": -3.5,
+     "Em": -13.7
     }
    ],
    "ny": false
@@ -1321,15 +1404,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 19,
+   "dagarMedAff": 20,
    "dagarKrav": 10,
-   "dagarGatt": 20,
-   "delta": 3.0,
-   "t": 0.29,
-   "p": 0.3876,
+   "dagarGatt": 21,
+   "delta": 3.1,
+   "t": 0.32,
+   "p": 0.3774,
    "krav": 0.0016,
-   "E": 8.8,
-   "aff": 225,
+   "E": 9.3,
+   "aff": 261,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1432,6 +1515,11 @@
      "d": "2026-12-02",
      "E": 3.0,
      "Em": 20.2
+    },
+    {
+     "d": "2026-12-03",
+     "E": 12.5,
+     "Em": -6.8
     }
    ],
    "ny": false
@@ -1445,15 +1533,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 20,
+   "dagarMedAff": 21,
    "dagarKrav": 10,
-   "dagarGatt": 20,
-   "delta": 3.8,
+   "dagarGatt": 21,
+   "delta": 3.5,
    "t": 0.16,
-   "p": 0.4384,
+   "p": 0.439,
    "krav": 0.0016,
-   "E": -5.6,
-   "aff": 298,
+   "E": -5.1,
+   "aff": 310,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1556,6 +1644,11 @@
      "d": "2026-12-02",
      "E": -45.1,
      "Em": -33.2
+    },
+    {
+     "d": "2026-12-03",
+     "E": 6.4,
+     "Em": 36.3
     }
    ],
    "ny": false
@@ -1569,15 +1662,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 20,
+   "dagarMedAff": 21,
    "dagarKrav": 10,
-   "dagarGatt": 20,
-   "delta": 4.6,
+   "dagarGatt": 21,
+   "delta": 4.4,
    "t": 0.97,
-   "p": 0.1719,
+   "p": 0.1716,
    "krav": 0.0016,
    "E": 7.4,
-   "aff": 456,
+   "aff": 493,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1680,6 +1773,11 @@
      "d": "2026-12-02",
      "E": -9.7,
      "Em": 2.7
+    },
+    {
+     "d": "2026-12-03",
+     "E": 7.3,
+     "Em": -10.6
     }
    ],
    "ny": false
@@ -1693,15 +1791,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 19,
+   "dagarMedAff": 20,
    "dagarKrav": 10,
-   "dagarGatt": 20,
-   "delta": -2.0,
-   "t": -0.12,
-   "p": 0.5457,
+   "dagarGatt": 21,
+   "delta": -1.6,
+   "t": -0.1,
+   "p": 0.5394,
    "krav": 0.0016,
-   "E": 12.9,
-   "aff": 214,
+   "E": 12.8,
+   "aff": 250,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1804,6 +1902,11 @@
      "d": "2026-12-02",
      "E": 9.4,
      "Em": 26.0
+    },
+    {
+     "d": "2026-12-03",
+     "E": 12.5,
+     "Em": -6.8
     }
    ],
    "ny": false
@@ -1817,15 +1920,15 @@
    "mot": "drift",
    "motNamn": "urvalet",
    "neutral": false,
-   "dagarMedAff": 20,
+   "dagarMedAff": 21,
    "dagarKrav": 10,
-   "dagarGatt": 20,
-   "delta": -1.0,
-   "t": -0.35,
-   "p": 0.6344,
+   "dagarGatt": 21,
+   "delta": -0.7,
+   "t": -0.25,
+   "p": 0.5983,
    "krav": 0.0016,
-   "E": 9.5,
-   "aff": 392,
+   "E": 9.8,
+   "aff": 428,
    "vinnare": false,
    "tidigast": "2026-11-18",
    "perDag": [
@@ -1928,121 +2031,184 @@
      "d": "2026-12-02",
      "E": 0.1,
      "Em": 8.4
+    },
+    {
+     "d": "2026-12-03",
+     "E": 12.5,
+     "Em": -6.8
     }
    ],
    "ny": false
+  },
+  {
+   "id": "MOT30",
+   "namn": "Plan C: gå mot senaste 30 min",
+   "beskr": "Varje 5:e minut i guld, silver och olja: gå emot senaste halvtimmens rörelse, håll 30 min. Håller marknadens tillbakagång från okt–nov i sig? Framåt från 3/12.",
+   "primar": false,
+   "fran": "2026-12-03",
+   "mot": "noll",
+   "motNamn": "noll",
+   "neutral": true,
+   "dagarMedAff": 1,
+   "dagarKrav": 10,
+   "dagarGatt": 1,
+   "delta": -6.1,
+   "t": null,
+   "p": null,
+   "krav": 0.0125,
+   "E": -6.1,
+   "aff": null,
+   "vinnare": false,
+   "tidigast": "2026-12-16",
+   "perDag": [
+    {
+     "d": "2026-12-03",
+     "E": -6.1,
+     "Em": -6.1
+    }
+   ],
+   "ny": true
+  },
+  {
+   "id": "P1N36",
+   "namn": "Plan C: falskt utbrott",
+   "beskr": "Priset bryter tre timmars högsta eller lägsta och stänger tillbaka innanför — handla vändningen, håll 30 min. Räknas bara om det slår 'gå mot senaste 30 min'. Framåt från 3/12.",
+   "primar": false,
+   "fran": "2026-12-03",
+   "mot": "MOT30",
+   "motNamn": "'gå mot senaste 30 min'",
+   "neutral": true,
+   "dagarMedAff": 1,
+   "dagarKrav": 10,
+   "dagarGatt": 1,
+   "delta": -29.8,
+   "t": null,
+   "p": null,
+   "krav": 0.0125,
+   "E": -29.8,
+   "aff": null,
+   "vinnare": false,
+   "tidigast": "2026-12-16",
+   "perDag": [
+    {
+     "d": "2026-12-03",
+     "E": -29.8,
+     "Em": -29.8
+    }
+   ],
+   "ny": true
   }
  ],
  "vinnare": [],
  "bayesIdag": {
-  "datum": "2026-12-03",
+  "datum": "2026-12-04",
   "klasser": [
    {
     "klass": "PASS SILVER",
     "dom": "PASS",
     "sym": "SILVER",
-    "kant": 7.2,
-    "t": 0.82,
-    "p": 0.2141,
+    "kant": 8.0,
+    "t": 1.0,
+    "p": 0.1668,
     "krav": 0.0056,
-    "dagar": 15,
-    "aff": 1204,
-    "godkand": false
-   },
-   {
-    "klass": "ingen SILVER",
-    "dom": "ingen",
-    "sym": "SILVER",
-    "kant": 2.2,
-    "t": 0.13,
-    "p": 0.4505,
-    "krav": 0.0111,
-    "dagar": 15,
-    "aff": 3895,
+    "dagar": 16,
+    "aff": 1292,
     "godkand": false
    },
    {
     "klass": "FAIL GULD",
     "dom": "FAIL",
     "sym": "GULD",
-    "kant": 1.5,
-    "t": -0.02,
-    "p": 0.5081,
-    "krav": 0.0167,
-    "dagar": 15,
-    "aff": 3281,
-    "godkand": false
-   },
-   {
-    "klass": "FAIL OLJA",
-    "dom": "FAIL",
-    "sym": "OLJA",
-    "kant": 0.6,
-    "t": -0.22,
-    "p": 0.587,
-    "krav": 0.0222,
-    "dagar": 15,
-    "aff": 3472,
-    "godkand": false
-   },
-   {
-    "klass": "PASS OLJA",
-    "dom": "PASS",
-    "sym": "OLJA",
-    "kant": -8.2,
-    "t": -0.68,
-    "p": 0.7469,
-    "krav": 0.0278,
-    "dagar": 15,
-    "aff": 359,
+    "kant": 1.7,
+    "t": 0.03,
+    "p": 0.4864,
+    "krav": 0.0111,
+    "dagar": 16,
+    "aff": 3387,
     "godkand": false
    },
    {
     "klass": "PASS GULD",
     "dom": "PASS",
     "sym": "GULD",
-    "kant": -6.9,
-    "t": -0.7,
-    "p": 0.752,
-    "krav": 0.0333,
-    "dagar": 13,
-    "aff": 376,
+    "kant": -0.5,
+    "t": -0.16,
+    "p": 0.5622,
+    "krav": 0.0167,
+    "dagar": 14,
+    "aff": 379,
     "godkand": false
    },
    {
-    "klass": "FAIL SILVER",
-    "dom": "FAIL",
-    "sym": "SILVER",
-    "kant": -4.7,
-    "t": -1.77,
-    "p": 0.9506,
-    "krav": 0.0389,
-    "dagar": 15,
-    "aff": 1867,
-    "godkand": false
-   },
-   {
-    "klass": "ingen GULD",
+    "klass": "ingen SILVER",
     "dom": "ingen",
-    "sym": "GULD",
-    "kant": -4.8,
-    "t": -1.86,
-    "p": 0.9582,
-    "krav": 0.0444,
-    "dagar": 15,
-    "aff": 4283,
+    "sym": "SILVER",
+    "kant": -0.0,
+    "t": -0.35,
+    "p": 0.6345,
+    "krav": 0.0222,
+    "dagar": 16,
+    "aff": 4092,
+    "godkand": false
+   },
+   {
+    "klass": "FAIL OLJA",
+    "dom": "FAIL",
+    "sym": "OLJA",
+    "kant": -1.0,
+    "t": -0.56,
+    "p": 0.7094,
+    "krav": 0.0278,
+    "dagar": 16,
+    "aff": 3788,
+    "godkand": false
+   },
+   {
+    "klass": "PASS OLJA",
+    "dom": "PASS",
+    "sym": "OLJA",
+    "kant": -9.6,
+    "t": -0.83,
+    "p": 0.7894,
+    "krav": 0.0333,
+    "dagar": 16,
+    "aff": 387,
     "godkand": false
    },
    {
     "klass": "ingen OLJA",
     "dom": "ingen",
     "sym": "OLJA",
-    "kant": -6.0,
-    "t": -1.92,
-    "p": 0.9624,
+    "kant": -5.5,
+    "t": -1.9,
+    "p": 0.9613,
+    "krav": 0.0389,
+    "dagar": 16,
+    "aff": 5068,
+    "godkand": false
+   },
+   {
+    "klass": "FAIL SILVER",
+    "dom": "FAIL",
+    "sym": "SILVER",
+    "kant": -6.1,
+    "t": -2.13,
+    "p": 0.9749,
+    "krav": 0.0444,
+    "dagar": 16,
+    "aff": 1903,
+    "godkand": false
+   },
+   {
+    "klass": "ingen GULD",
+    "dom": "ingen",
+    "sym": "GULD",
+    "kant": -5.8,
+    "t": -2.19,
+    "p": 0.9778,
     "krav": 0.05,
-    "dagar": 15,
-    "aff": 4841,
+    "dagar": 16,
+    "aff": 4521,
     "godkand": false
    }
   ],
@@ -2563,12 +2729,63 @@
      "kant": -6.0
     }
    }
+  },
+  {
+   "datum": "2026-12-04",
+   "valda": 4,
+   "klasser": {
+    "PASS SILVER": {
+     "p": 0.1668,
+     "krav": 0.0056,
+     "kant": 8.0
+    },
+    "FAIL GULD": {
+     "p": 0.4864,
+     "krav": 0.0111,
+     "kant": 1.7
+    },
+    "PASS GULD": {
+     "p": 0.5622,
+     "krav": 0.0167,
+     "kant": -0.5
+    },
+    "ingen SILVER": {
+     "p": 0.6345,
+     "krav": 0.0222,
+     "kant": -0.0
+    },
+    "FAIL OLJA": {
+     "p": 0.7094,
+     "krav": 0.0278,
+     "kant": -1.0
+    },
+    "PASS OLJA": {
+     "p": 0.7894,
+     "krav": 0.0333,
+     "kant": -9.6
+    },
+    "ingen OLJA": {
+     "p": 0.9613,
+     "krav": 0.0389,
+     "kant": -5.5
+    },
+    "FAIL SILVER": {
+     "p": 0.9749,
+     "krav": 0.0444,
+     "kant": -6.1
+    },
+    "ingen GULD": {
+     "p": 0.9778,
+     "krav": 0.05,
+     "kant": -5.8
+    }
+   }
   }
  ],
  "regler": {
-  "genererad": "2026-12-03T05:01:13",
+  "genererad": "2026-12-04T05:02:51",
   "fran": "2026-11-12",
-  "dagar": 15,
+  "dagar": 16,
   "lista": [
    {
     "id": "HANDELSTID",
@@ -2577,27 +2794,27 @@
     "varde": 0,
     "enhet": "kr/dag",
     "t": null,
-    "dagar": 15,
+    "dagar": 16,
     "dom": "skydd"
    },
    {
     "id": "KÖPSTOPP",
     "namn": "Köpstopp före stängning",
     "beskr": "inget köp om genomets vinnartid inte ryms före stängning",
-    "varde": 117.4,
+    "varde": 110.0,
     "enhet": "kr/dag",
-    "t": 2.34,
-    "dagar": 15,
+    "t": 2.31,
+    "dagar": 16,
     "dom": "tjänar"
    },
    {
     "id": "FÖRLUST-COOLDOWN",
     "namn": "Paus efter förlust",
     "beskr": "paus efter förlust i samma riktning",
-    "varde": -17.9,
+    "varde": -16.8,
     "enhet": "kr/dag",
     "t": -1.28,
-    "dagar": 15,
+    "dagar": 16,
     "dom": "obevisad"
    },
    {
@@ -2607,7 +2824,7 @@
     "varde": 0,
     "enhet": "kr/dag",
     "t": null,
-    "dagar": 15,
+    "dagar": 16,
     "dom": "avstängd"
    },
    {
@@ -2617,47 +2834,47 @@
     "varde": 0,
     "enhet": "kr/dag",
     "t": null,
-    "dagar": 15,
+    "dagar": 16,
     "dom": "avstängd"
    },
    {
     "id": "MAKRO",
     "namn": "Makrogrinden",
     "beskr": "vänta runt makrohändelser",
-    "varde": -229.0,
+    "varde": -199.4,
     "enhet": "kr/dag",
-    "t": -2.02,
-    "dagar": 15,
-    "dom": "kostar"
+    "t": -1.9,
+    "dagar": 16,
+    "dom": "obevisad"
    },
    {
     "id": "SIGNALÅLDER",
     "namn": "Signalålder",
     "beskr": "köp inte en signal äldre än MaxSignalAgeBars",
-    "varde": -54.0,
+    "varde": -35.4,
     "enhet": "kr/dag",
-    "t": -1.15,
-    "dagar": 15,
+    "t": -0.92,
+    "dagar": 16,
     "dom": "obevisad"
    },
    {
     "id": "URVALSKRAVEN",
     "namn": "Urvalets krav (≥ 8 vinster)",
     "beskr": "≥ 8 vinster m.m. (lotten bland godkända mot katalogen)",
-    "varde": -5.4,
+    "varde": -4.5,
     "enhet": "kr/aff",
-    "t": -0.28,
-    "dagar": 20,
+    "t": -0.25,
+    "dagar": 21,
     "dom": "obevisad"
    },
    {
     "id": "URVALSRANKNINGEN",
     "namn": "Urvalets rangordning",
     "beskr": "kr-rankningen (urvalet mot lotten bland godkända)",
-    "varde": -3.8,
+    "varde": -3.5,
     "enhet": "kr/aff",
     "t": -0.16,
-    "dagar": 20,
+    "dagar": 21,
     "dom": "obevisad"
    }
   ]
@@ -2667,8 +2884,8 @@
    "nr": 1,
    "titel": "Ett urval med bevisad kant",
    "status": "pagar",
-   "text": "Korgen ska tjäna mer än kostnaden när riktningen räknats bort: ≥ 10 handelsdagar, 97,5 % bevisgrad. Läge: 6 av 10 dagar.",
-   "progress": 0.6
+   "text": "Korgen ska tjäna mer än kostnaden när riktningen räknats bort: ≥ 10 handelsdagar, 97,5 % bevisgrad. Läge: 7 av 10 dagar.",
+   "progress": 0.7
   },
   {
    "nr": 2,
