@@ -1,5 +1,61 @@
 [
  {
+  "tid": "2026-12-05T06:50",
+  "typ": "in",
+  "id": "evo-SILVER-1h-S-462972",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +19 kr, P(E>0) 0.98, n 11, riktning 88 %"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "in",
+  "id": "trend-OLJA-5m-S-629607",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +14 kr, P(E>0) 0.98, n 67, riktning 78 %"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "in",
+  "id": "statL-SILVER-15m-S-537637",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +12 kr, P(E>0) 0.96, n 19, riktning 89 %"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "in",
+  "id": "trend-GULD-5m-L-777547",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +11 kr, P(E>0) 0.96, n 24, riktning 88 %"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "ut",
+  "id": "evo-SILVER-1h-S-125244",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "ut",
+  "id": "spec-OLJA-15m-S-648401",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "ut",
+  "id": "trend-GULD-5m-L-270931",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
+  "tid": "2026-12-05T06:50",
+  "typ": "ut",
+  "id": "statL-SILVER-5m-S-24608",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
   "tid": "2026-12-04T06:50",
   "typ": "in",
   "id": "evo-GULD-1h-L-110975",
