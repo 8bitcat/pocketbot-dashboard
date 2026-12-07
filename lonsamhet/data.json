@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T05:00",
+ "uppdaterad": "2026-12-07T05:00",
  "fel": [],
  "rader": {
   "drift": {
@@ -2219,7 +2219,7 @@
  ],
  "vinnare": [],
  "bayesIdag": {
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "klasser": [
    {
     "klass": "PASS SILVER",
@@ -3000,10 +3000,61 @@
      "kant": -6.7
     }
    }
+  },
+  {
+   "datum": "2026-12-07",
+   "valda": 4,
+   "klasser": {
+    "PASS SILVER": {
+     "p": 0.1122,
+     "krav": 0.0056,
+     "kant": 9.4
+    },
+    "ingen SILVER": {
+     "p": 0.3696,
+     "krav": 0.0111,
+     "kant": 3.5
+    },
+    "FAIL GULD": {
+     "p": 0.5471,
+     "krav": 0.0167,
+     "kant": 1.1
+    },
+    "PASS GULD": {
+     "p": 0.769,
+     "krav": 0.0222,
+     "kant": -10.1
+    },
+    "FAIL OLJA": {
+     "p": 0.8309,
+     "krav": 0.0278,
+     "kant": -3.2
+    },
+    "PASS OLJA": {
+     "p": 0.8594,
+     "krav": 0.0333,
+     "kant": -13.1
+    },
+    "FAIL SILVER": {
+     "p": 0.9475,
+     "krav": 0.0389,
+     "kant": -4.7
+    },
+    "ingen GULD": {
+     "p": 0.9794,
+     "krav": 0.0444,
+     "kant": -5.4
+    },
+    "ingen OLJA": {
+     "p": 0.98,
+     "krav": 0.05,
+     "kant": -6.7
+    }
+   }
   }
  ],
  "regler": {
-  "genererad": "2026-12-06T05:01:20",
+  "genererad": "2026-12-07T05:01:07",
   "fran": "2026-11-12",
   "dagar": 17,
   "lista": [

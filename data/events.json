@@ -1,5 +1,33 @@
 [
  {
+  "tid": "2026-12-06T06:50",
+  "typ": "in",
+  "id": "trend-OLJA-5m-S-345311",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +28 kr, P(E>0) 0.98, n 11, riktning 82 %"
+ },
+ {
+  "tid": "2026-12-06T06:50",
+  "typ": "in",
+  "id": "trend-GULD-5m-L-270931",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet: E_lo +9 kr, P(E>0) 0.94, n 13, riktning 92 %"
+ },
+ {
+  "tid": "2026-12-06T06:50",
+  "typ": "ut",
+  "id": "trend-OLJA-5m-S-629607",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
+  "tid": "2026-12-06T06:50",
+  "typ": "ut",
+  "id": "trend-GULD-5m-L-777547",
+  "konto": "Godispåsen",
+  "skal": "katalogurvalet 15/10: inte bland de valda"
+ },
+ {
   "tid": "2026-12-05T06:50",
   "typ": "in",
   "id": "evo-SILVER-1h-S-462972",
