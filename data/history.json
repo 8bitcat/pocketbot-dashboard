@@ -7,11 +7,11 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 9886.75,
-   "basen": 926.1
+   "godis": 9053.26,
+   "basen": -0.0
   },
   "svept": 23.86,
-  "total": 10836.71,
+  "total": 9077.12,
   "takt": {
    "godis": -229.42,
    "basen": 0.0
@@ -70,11 +70,11 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 9886.75,
-   "basen": 926.1
+   "godis": 9053.26,
+   "basen": -0.0
   },
   "svept": 23.86,
-  "total": 10836.71,
+  "total": 9077.12,
   "takt": {
    "godis": -191.19,
    "basen": 0.0
@@ -133,21 +133,18 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 10158.08,
-   "basen": 926.1
+   "godis": 9324.59,
+   "basen": -0.0
   },
   "svept": 23.86,
-  "total": 11108.04,
+  "total": 9348.45,
   "takt": {
    "godis": -125.11,
    "basen": 0.0
   },
   "fonster": 21,
   "mal": {
-   "breakeven_godis": {
-    "dagar": 0,
-    "datum": "2026-08-12"
-   },
+   "breakeven_godis": null,
    "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
@@ -170,35 +167,29 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-12"
+     "dagar": 9,
+     "datum": "2026-08-25"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 118,
-     "datum": "2027-01-25"
+     "dagar": 128,
+     "datum": "2027-02-08"
     },
     "total_100k": {
-     "dagar": 1065,
-     "datum": "2030-09-11"
+     "dagar": 1086,
+     "datum": "2030-10-10"
     },
     "total_1m": null
    },
    "2v": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-12"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-12"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
@@ -214,21 +205,18 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 10214.44,
-   "basen": 926.1
+   "godis": 9380.95,
+   "basen": -0.0
   },
   "svept": 23.86,
-  "total": 11164.4,
+  "total": 9404.81,
   "takt": {
    "godis": -102.43,
    "basen": 0.0
   },
   "fonster": 21,
   "mal": {
-   "breakeven_godis": {
-    "dagar": 0,
-    "datum": "2026-08-13"
-   },
+   "breakeven_godis": null,
    "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
@@ -251,38 +239,32 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-13"
+     "dagar": 7,
+     "datum": "2026-08-24"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 95,
-     "datum": "2026-12-24"
+     "dagar": 104,
+     "datum": "2027-01-06"
     },
     "total_100k": {
-     "dagar": 865,
-     "datum": "2029-12-06"
+     "dagar": 882,
+     "datum": "2029-12-31"
     },
     "total_1m": {
-     "dagar": 9623,
-     "datum": "2063-07-03"
+     "dagar": 9640,
+     "datum": "2063-07-26"
     }
    },
    "2v": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-13"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-13"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
@@ -298,21 +280,18 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 10185.82,
-   "basen": 926.1
+   "godis": 9352.33,
+   "basen": -0.0
   },
   "svept": 23.86,
-  "total": 11135.78,
+  "total": 9376.19,
   "takt": {
    "godis": -94.23,
    "basen": 0.0
   },
   "fonster": 21,
   "mal": {
-   "breakeven_godis": {
-    "dagar": 0,
-    "datum": "2026-08-14"
-   },
+   "breakeven_godis": null,
    "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
@@ -335,35 +314,29 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-14"
+     "dagar": 8,
+     "datum": "2026-08-26"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 114,
-     "datum": "2027-01-21"
+     "dagar": 124,
+     "datum": "2027-02-04"
     },
     "total_100k": {
-     "dagar": 1035,
-     "datum": "2030-08-02"
+     "dagar": 1056,
+     "datum": "2030-09-02"
     },
     "total_1m": null
    },
    "2v": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-14"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-14"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
@@ -379,21 +352,18 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 10074.99,
-   "basen": 926.1
+   "godis": 9241.5,
+   "basen": -0.0
   },
   "svept": 23.86,
-  "total": 11024.95,
+  "total": 9265.36,
   "takt": {
    "godis": -95.89,
    "basen": 0.0
   },
   "fonster": 21,
   "mal": {
-   "breakeven_godis": {
-    "dagar": 0,
-    "datum": "2026-08-17"
-   },
+   "breakeven_godis": null,
    "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
@@ -416,35 +386,29 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-17"
+     "dagar": 21,
+     "datum": "2026-09-15"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 263,
-     "datum": "2027-08-19"
+     "dagar": 286,
+     "datum": "2027-09-21"
     },
     "total_100k": {
-     "dagar": 2364,
-     "datum": "2035-09-07"
+     "dagar": 2411,
+     "datum": "2035-11-13"
     },
     "total_1m": null
    },
    "2v": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-17"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-17"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
@@ -460,28 +424,25 @@
    "basen": 82.86
   },
   "saldo": {
-   "godis": 10133.32,
-   "basen": 10926.1
+   "godis": 9299.83,
+   "basen": 10000.0
   },
   "svept": 106.72,
-  "total": 21166.14,
+  "total": 19406.55,
   "takt": {
    "godis": -81.87,
    "basen": 7.53
   },
   "fonster": 21,
   "mal": {
-   "breakeven_godis": {
-    "dagar": 0,
-    "datum": "2026-08-18"
-   },
+   "breakeven_godis": null,
    "breakeven_basen": {
     "dagar": 0,
     "datum": "2026-08-18"
    },
    "hink_10k": {
-    "dagar": 1184,
-    "datum": "2031-03-03"
+    "dagar": 1314,
+    "datum": "2031-09-01"
    },
    "total_100k": null,
    "total_1m": null
@@ -503,51 +464,45 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-18"
+     "dagar": 15,
+     "datum": "2026-09-08"
     },
     "breakeven_basen": {
      "dagar": 0,
      "datum": "2026-08-18"
     },
     "hink_10k": {
-     "dagar": 135,
-     "datum": "2027-02-23"
+     "dagar": 161,
+     "datum": "2027-03-31"
     },
     "total_100k": {
-     "dagar": 1197,
-     "datum": "2031-03-20"
+     "dagar": 1224,
+     "datum": "2031-04-28"
     },
     "total_1m": null
    },
    "2v": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-18"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": {
      "dagar": 0,
      "datum": "2026-08-18"
     },
     "hink_10k": {
-     "dagar": 1078,
-     "datum": "2030-10-04"
+     "dagar": 1194,
+     "datum": "2031-03-17"
     },
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-18"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": {
      "dagar": 0,
      "datum": "2026-08-18"
     },
     "hink_10k": {
-     "dagar": 1184,
-     "datum": "2031-03-03"
+     "dagar": 1314,
+     "datum": "2031-09-01"
     },
     "total_100k": null,
     "total_1m": null
@@ -562,28 +517,25 @@
    "basen": -15.83
   },
   "saldo": {
-   "godis": 10139.81,
-   "basen": 10910.27
+   "godis": 9306.32,
+   "basen": 9984.17
   },
   "svept": 106.72,
-  "total": 21156.8,
+  "total": 19397.21,
   "takt": {
    "godis": -74.5,
    "basen": 5.59
   },
   "fonster": 21,
   "mal": {
-   "breakeven_godis": {
-    "dagar": 0,
-    "datum": "2026-08-19"
-   },
+   "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-19"
+    "dagar": 3,
+    "datum": "2026-08-24"
    },
    "hink_10k": {
-    "dagar": 1597,
-    "datum": "2032-10-01"
+    "dagar": 1774,
+    "datum": "2033-06-07"
    },
    "total_100k": null,
    "total_1m": null
@@ -604,55 +556,49 @@
   },
   "malF": {
    "1v": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-19"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-19"
+     "dagar": 2,
+     "datum": "2026-08-21"
     },
     "hink_10k": {
-     "dagar": 660,
-     "datum": "2029-02-28"
+     "dagar": 740,
+     "datum": "2029-06-20"
     },
     "total_100k": {
-     "dagar": 6628,
-     "datum": "2052-01-15"
+     "dagar": 6707,
+     "datum": "2052-05-03"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-19"
+     "dagar": 18,
+     "datum": "2026-09-14"
     },
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-19"
+     "dagar": 3,
+     "datum": "2026-08-24"
     },
     "hink_10k": {
-     "dagar": 190,
-     "datum": "2027-05-12"
+     "dagar": 228,
+     "datum": "2027-07-05"
     },
     "total_100k": {
-     "dagar": 1691,
-     "datum": "2033-02-10"
+     "dagar": 1729,
+     "datum": "2033-04-05"
     },
     "total_1m": null
    },
    "1m": {
-    "breakeven_godis": {
-     "dagar": 0,
-     "datum": "2026-08-19"
-    },
+    "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-19"
+     "dagar": 3,
+     "datum": "2026-08-24"
     },
     "hink_10k": {
-     "dagar": 1597,
-     "datum": "2032-10-01"
+     "dagar": 1774,
+     "datum": "2033-06-07"
     },
     "total_100k": null,
     "total_1m": null
@@ -667,11 +613,11 @@
    "basen": -519.88
   },
   "saldo": {
-   "godis": 9494.02,
-   "basen": 10390.39
+   "godis": 8660.53,
+   "basen": 9464.29
   },
   "svept": 106.72,
-  "total": 19991.13,
+  "total": 18231.54,
   "takt": {
    "godis": -118.45,
    "basen": -34.83
@@ -679,10 +625,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-20"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -704,30 +647,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-20"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-20"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-20"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -742,11 +676,11 @@
    "basen": -251.81
   },
   "saldo": {
-   "godis": 9983.18,
-   "basen": 10138.58
+   "godis": 9149.69,
+   "basen": 9212.48
   },
   "svept": 106.72,
-  "total": 20228.48,
+  "total": 18468.89,
   "takt": {
    "godis": -75.05,
    "basen": -50.33
@@ -754,10 +688,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-21"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -779,39 +710,30 @@
   "malF": {
    "1v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-21"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 1,
-     "datum": "2026-08-24"
+     "dagar": 38,
+     "datum": "2026-10-14"
     },
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-21"
-    },
+    "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 434,
-     "datum": "2028-04-20"
+     "dagar": 474,
+     "datum": "2028-06-15"
     },
     "total_100k": {
-     "dagar": 3962,
-     "datum": "2041-10-29"
+     "dagar": 4003,
+     "datum": "2041-12-25"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-21"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -826,11 +748,11 @@
    "basen": 128.7
   },
   "saldo": {
-   "godis": 9642.1,
-   "basen": 10267.28
+   "godis": 8808.61,
+   "basen": 9341.18
   },
   "svept": 106.72,
-  "total": 20016.1,
+  "total": 18256.51,
   "takt": {
    "godis": -92.78,
    "basen": -38.4
@@ -838,10 +760,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-24"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -863,30 +782,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-24"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-24"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-24"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -901,11 +811,11 @@
    "basen": 301.67
   },
   "saldo": {
-   "godis": 9206.85,
-   "basen": 10568.95
+   "godis": 8373.36,
+   "basen": 9642.85
   },
   "svept": 106.72,
-  "total": 19882.52,
+  "total": 18122.93,
   "takt": {
    "godis": -114.19,
    "basen": -17.14
@@ -913,10 +823,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-25"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -938,30 +845,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-25"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-25"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-25"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -976,11 +874,11 @@
    "basen": -406.41
   },
   "saldo": {
-   "godis": 9362.26,
-   "basen": 10162.54
+   "godis": 8528.77,
+   "basen": 9236.44
   },
   "svept": 106.72,
-  "total": 19631.52,
+  "total": 17871.93,
   "takt": {
    "godis": -98.33,
    "basen": -40.04
@@ -988,10 +886,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-26"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -1013,30 +908,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-26"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-26"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-26"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -1051,11 +937,11 @@
    "basen": 303.61
   },
   "saldo": {
-   "godis": 9170.93,
-   "basen": 10466.15
+   "godis": 8337.44,
+   "basen": 9540.05
   },
   "svept": 106.72,
-  "total": 19743.8,
+  "total": 17984.21,
   "takt": {
    "godis": -103.5,
    "basen": -20.95
@@ -1063,10 +949,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-27"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -1089,35 +972,29 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-27"
+     "dagar": 31,
+     "datum": "2026-10-09"
     },
     "hink_10k": {
-     "dagar": 623,
-     "datum": "2029-01-16"
+     "dagar": 684,
+     "datum": "2029-04-11"
     },
     "total_100k": {
-     "dagar": 5903,
-     "datum": "2049-04-13"
+     "dagar": 5968,
+     "datum": "2049-07-13"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-27"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-27"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -1132,11 +1009,11 @@
    "basen": 167.14
   },
   "saldo": {
-   "godis": 9293.48,
-   "basen": 10633.29
+   "godis": 8459.99,
+   "basen": 9707.19
   },
   "svept": 106.72,
-  "total": 20033.49,
+  "total": 18273.9,
   "takt": {
    "godis": -91.6,
    "basen": -11.05
@@ -1144,10 +1021,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-28"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -1170,38 +1044,32 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-28"
+     "dagar": 3,
+     "datum": "2026-09-02"
     },
     "hink_10k": {
-     "dagar": 94,
-     "datum": "2027-01-07"
+     "dagar": 103,
+     "datum": "2027-01-20"
     },
     "total_100k": {
-     "dagar": 904,
-     "datum": "2030-02-14"
+     "dagar": 913,
+     "datum": "2030-02-27"
     },
     "total_1m": {
-     "dagar": 10000,
-     "datum": "2064-12-26"
+     "dagar": 10009,
+     "datum": "2065-01-08"
     }
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-28"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-28"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -1216,11 +1084,11 @@
    "basen": 53.94
   },
   "saldo": {
-   "godis": 8546.53,
-   "basen": 10687.23
+   "godis": 7713.04,
+   "basen": 9761.13
   },
   "svept": 106.72,
-  "total": 19340.48,
+  "total": 17580.89,
   "takt": {
    "godis": -124.37,
    "basen": -7.8
@@ -1228,10 +1096,7 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": null,
-   "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-08-31"
-   },
+   "breakeven_basen": null,
    "hink_10k": null,
    "total_100k": null,
    "total_1m": null
@@ -1254,35 +1119,29 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-31"
+     "dagar": 3,
+     "datum": "2026-09-03"
     },
     "hink_10k": {
-     "dagar": 110,
-     "datum": "2027-02-01"
+     "dagar": 121,
+     "datum": "2027-02-16"
     },
     "total_100k": {
-     "dagar": 1065,
-     "datum": "2030-09-30"
+     "dagar": 1076,
+     "datum": "2030-10-15"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-31"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-08-31"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -1297,11 +1156,11 @@
    "basen": 208.14
   },
   "saldo": {
-   "godis": 7849.64,
-   "basen": 10895.37
+   "godis": 7016.15,
+   "basen": 9969.27
   },
   "svept": 106.72,
-  "total": 18851.73,
+  "total": 17092.14,
   "takt": {
    "godis": -151.63,
    "basen": 2.48
@@ -1310,12 +1169,12 @@
   "mal": {
    "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 0,
-    "datum": "2026-09-01"
+    "dagar": 13,
+    "datum": "2026-09-18"
    },
    "hink_10k": {
-    "dagar": 3625,
-    "datum": "2040-07-24"
+    "dagar": 3998,
+    "datum": "2041-12-27"
    },
    "total_100k": null,
    "total_1m": null
@@ -1338,25 +1197,22 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-09-01"
+     "dagar": 1,
+     "datum": "2026-09-02"
     },
     "hink_10k": {
-     "dagar": 138,
-     "datum": "2027-03-12"
+     "dagar": 153,
+     "datum": "2027-04-02"
     },
     "total_100k": {
-     "dagar": 1364,
-     "datum": "2031-11-24"
+     "dagar": 1379,
+     "datum": "2031-12-15"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
-    "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-09-01"
-    },
+    "breakeven_basen": null,
     "hink_10k": null,
     "total_100k": null,
     "total_1m": null
@@ -1364,12 +1220,12 @@
    "1m": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 0,
-     "datum": "2026-09-01"
+     "dagar": 13,
+     "datum": "2026-09-18"
     },
     "hink_10k": {
-     "dagar": 3625,
-     "datum": "2040-07-24"
+     "dagar": 3998,
+     "datum": "2041-12-27"
     },
     "total_100k": null,
     "total_1m": null
@@ -1384,11 +1240,11 @@
    "basen": 173.28
   },
   "saldo": {
-   "godis": 7897.39,
-   "basen": 10926.11
+   "godis": 7063.9,
+   "basen": 10000.01
   },
   "svept": 249.26,
-  "total": 19072.76,
+  "total": 17313.17,
   "takt": {
    "godis": -151.72,
    "basen": 10.73
@@ -1401,12 +1257,12 @@
     "datum": "2026-09-02"
    },
    "hink_10k": {
-    "dagar": 823,
-    "datum": "2029-10-29"
+    "dagar": 909,
+    "datum": "2030-02-26"
    },
    "total_100k": {
-    "dagar": 8289,
-    "datum": "2058-06-11"
+    "dagar": 8368,
+    "datum": "2058-09-30"
    },
    "total_1m": null
   },
@@ -1432,16 +1288,16 @@
      "datum": "2026-09-02"
     },
     "hink_10k": {
-     "dagar": 49,
-     "datum": "2026-11-10"
+     "dagar": 54,
+     "datum": "2026-11-17"
     },
     "total_100k": {
-     "dagar": 491,
-     "datum": "2028-07-20"
+     "dagar": 497,
+     "datum": "2028-07-28"
     },
     "total_1m": {
-     "dagar": 5457,
-     "datum": "2047-08-02"
+     "dagar": 5463,
+     "datum": "2047-08-12"
     }
    },
    "2v": {
@@ -1451,12 +1307,12 @@
      "datum": "2026-09-02"
     },
     "hink_10k": {
-     "dagar": 558,
-     "datum": "2028-10-23"
+     "dagar": 616,
+     "datum": "2029-01-11"
     },
     "total_100k": {
-     "dagar": 5620,
-     "datum": "2048-03-18"
+     "dagar": 5674,
+     "datum": "2048-06-02"
     },
     "total_1m": null
    },
@@ -1467,12 +1323,12 @@
      "datum": "2026-09-02"
     },
     "hink_10k": {
-     "dagar": 823,
-     "datum": "2029-10-29"
+     "dagar": 909,
+     "datum": "2030-02-26"
     },
     "total_100k": {
-     "dagar": 8289,
-     "datum": "2058-06-11"
+     "dagar": 8368,
+     "datum": "2058-09-30"
     },
     "total_1m": null
    }
@@ -1486,11 +1342,11 @@
    "basen": 84.0
   },
   "saldo": {
-   "godis": 7712.69,
-   "basen": 10926.1
+   "godis": 6879.2,
+   "basen": 10000.0
   },
   "svept": 333.27,
-  "total": 18972.06,
+  "total": 17212.47,
   "takt": {
    "godis": -96.56,
    "basen": 14.73
@@ -1503,12 +1359,12 @@
     "datum": "2026-09-03"
    },
    "hink_10k": {
-    "dagar": 594,
-    "datum": "2028-12-13"
+    "dagar": 657,
+    "datum": "2029-03-12"
    },
    "total_100k": {
-    "dagar": 6024,
-    "datum": "2049-10-06"
+    "dagar": 6091,
+    "datum": "2050-01-07"
    },
    "total_1m": null
   },
@@ -1534,16 +1390,16 @@
      "datum": "2026-09-03"
     },
     "hink_10k": {
-     "dagar": 64,
-     "datum": "2026-12-02"
+     "dagar": 71,
+     "datum": "2026-12-11"
     },
     "total_100k": {
-     "dagar": 648,
-     "datum": "2029-02-27"
+     "dagar": 654,
+     "datum": "2029-03-07"
     },
     "total_1m": {
-     "dagar": 7203,
-     "datum": "2054-04-14"
+     "dagar": 7209,
+     "datum": "2054-04-22"
     }
    },
    "2v": {
@@ -1553,12 +1409,12 @@
      "datum": "2026-09-03"
     },
     "hink_10k": {
-     "dagar": 115,
-     "datum": "2027-02-11"
+     "dagar": 127,
+     "datum": "2027-03-01"
     },
     "total_100k": {
-     "dagar": 1166,
-     "datum": "2031-02-21"
+     "dagar": 1178,
+     "datum": "2031-03-11"
     },
     "total_1m": null
    },
@@ -1569,12 +1425,12 @@
      "datum": "2026-09-03"
     },
     "hink_10k": {
-     "dagar": 594,
-     "datum": "2028-12-13"
+     "dagar": 657,
+     "datum": "2029-03-12"
     },
     "total_100k": {
-     "dagar": 6024,
-     "datum": "2049-10-06"
+     "dagar": 6091,
+     "datum": "2050-01-07"
     },
     "total_1m": null
    }
@@ -1588,11 +1444,11 @@
    "basen": 111.49
   },
   "saldo": {
-   "godis": 8790.49,
-   "basen": 10926.11
+   "godis": 7957.0,
+   "basen": 10000.01
   },
   "svept": 444.75,
-  "total": 20161.35,
+  "total": 18401.76,
   "takt": {
    "godis": -43.34,
    "basen": 20.04
@@ -1605,12 +1461,12 @@
     "datum": "2026-09-04"
    },
    "hink_10k": {
-    "dagar": 431,
-    "datum": "2028-05-01"
+    "dagar": 477,
+    "datum": "2028-07-04"
    },
    "total_100k": {
-    "dagar": 4423,
-    "datum": "2043-08-19"
+    "dagar": 4470,
+    "datum": "2043-10-23"
    },
    "total_1m": null
   },
@@ -1636,16 +1492,16 @@
      "datum": "2026-09-04"
     },
     "hink_10k": {
-     "dagar": 69,
-     "datum": "2026-12-10"
+     "dagar": 76,
+     "datum": "2026-12-21"
     },
     "total_100k": {
-     "dagar": 703,
-     "datum": "2029-05-16"
+     "dagar": 711,
+     "datum": "2029-05-28"
     },
     "total_1m": {
-     "dagar": 7837,
-     "datum": "2056-09-19"
+     "dagar": 7844,
+     "datum": "2056-09-28"
     }
    },
    "2v": {
@@ -1655,16 +1511,16 @@
      "datum": "2026-09-04"
     },
     "hink_10k": {
-     "dagar": 77,
-     "datum": "2026-12-22"
+     "dagar": 85,
+     "datum": "2027-01-01"
     },
     "total_100k": {
-     "dagar": 788,
-     "datum": "2029-09-12"
+     "dagar": 796,
+     "datum": "2029-09-24"
     },
     "total_1m": {
-     "dagar": 8784,
-     "datum": "2060-05-06"
+     "dagar": 8792,
+     "datum": "2060-05-18"
     }
    },
    "1m": {
@@ -1674,12 +1530,12 @@
      "datum": "2026-09-04"
     },
     "hink_10k": {
-     "dagar": 431,
-     "datum": "2028-05-01"
+     "dagar": 477,
+     "datum": "2028-07-04"
     },
     "total_100k": {
-     "dagar": 4423,
-     "datum": "2043-08-19"
+     "dagar": 4470,
+     "datum": "2043-10-23"
     },
     "total_1m": null
    }
@@ -1693,11 +1549,11 @@
    "basen": -2502.52
   },
   "saldo": {
-   "godis": 9182.03,
-   "basen": 8423.59
+   "godis": 8348.54,
+   "basen": 7497.49
   },
   "svept": 444.75,
-  "total": 18050.37,
+  "total": 16290.78,
   "takt": {
    "godis": -27.35,
    "basen": -99.12
@@ -1727,21 +1583,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 7,
-     "datum": "2026-09-16"
+     "dagar": 13,
+     "datum": "2026-09-24"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 82,
-     "datum": "2026-12-30"
+     "dagar": 89,
+     "datum": "2027-01-08"
     },
     "total_100k": {
-     "dagar": 712,
-     "datum": "2029-05-30"
+     "dagar": 720,
+     "datum": "2029-06-11"
     },
     "total_1m": {
-     "dagar": 7793,
-     "datum": "2056-07-20"
+     "dagar": 7801,
+     "datum": "2056-08-01"
     }
    },
    "2v": {
@@ -1768,11 +1624,11 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 8423.13,
-   "basen": 8423.59
+   "godis": 7589.64,
+   "basen": 7497.49
   },
   "svept": 444.75,
-  "total": 17291.47,
+  "total": 15531.88,
   "takt": {
    "godis": -69.7,
    "basen": -99.12
@@ -1802,21 +1658,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 14,
-     "datum": "2026-09-28"
+     "dagar": 22,
+     "datum": "2026-10-08"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 98,
-     "datum": "2027-01-22"
+     "dagar": 105,
+     "datum": "2027-02-02"
     },
     "total_100k": {
-     "dagar": 796,
-     "datum": "2029-09-26"
+     "dagar": 804,
+     "datum": "2029-10-08"
     },
     "total_1m": {
-     "dagar": 8643,
-     "datum": "2059-10-24"
+     "dagar": 8651,
+     "datum": "2059-11-05"
     }
    },
    "2v": {
@@ -1843,11 +1699,11 @@
    "basen": 47.16
   },
   "saldo": {
-   "godis": 9150.62,
-   "basen": 8470.75
+   "godis": 8317.13,
+   "basen": 7544.65
   },
   "svept": 444.75,
-  "total": 18066.12,
+  "total": 16306.53,
   "takt": {
    "godis": -35.05,
    "basen": -96.88
@@ -1877,21 +1733,21 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 4,
-     "datum": "2026-09-15"
+     "dagar": 7,
+     "datum": "2026-09-18"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 42,
-     "datum": "2026-11-06"
+     "dagar": 45,
+     "datum": "2026-11-11"
     },
     "total_100k": {
-     "dagar": 362,
-     "datum": "2028-01-28"
+     "dagar": 365,
+     "datum": "2028-02-02"
     },
     "total_1m": {
-     "dagar": 3952,
-     "datum": "2041-11-01"
+     "dagar": 3956,
+     "datum": "2041-11-07"
     }
    },
    "2v": {
@@ -1918,11 +1774,11 @@
    "basen": 519.63
   },
   "saldo": {
-   "godis": 9329.57,
-   "basen": 8990.38
+   "godis": 8496.08,
+   "basen": 8064.28
   },
   "svept": 444.75,
-  "total": 18764.7,
+  "total": 17005.11,
   "takt": {
    "godis": -39.45,
    "basen": -72.13
@@ -1952,36 +1808,36 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 3,
-     "datum": "2026-09-15"
+     "dagar": 5,
+     "datum": "2026-09-17"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 32,
-     "datum": "2026-10-26"
+     "dagar": 35,
+     "datum": "2026-10-29"
     },
     "total_100k": {
-     "dagar": 280,
-     "datum": "2027-10-07"
+     "dagar": 283,
+     "datum": "2027-10-12"
     },
     "total_1m": {
-     "dagar": 3063,
-     "datum": "2038-06-08"
+     "dagar": 3066,
+     "datum": "2038-06-11"
     }
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 43,
-     "datum": "2026-11-10"
+     "dagar": 95,
+     "datum": "2027-01-21"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 645,
-     "datum": "2029-03-01"
+     "dagar": 698,
+     "datum": "2029-05-15"
     },
     "total_100k": {
-     "dagar": 5695,
-     "datum": "2048-07-09"
+     "dagar": 5741,
+     "datum": "2048-09-11"
     },
     "total_1m": null
    },
@@ -2002,11 +1858,11 @@
    "basen": -254.04
   },
   "saldo": {
-   "godis": 9701.12,
-   "basen": 8736.34
+   "godis": 8867.63,
+   "basen": 7810.24
   },
   "svept": 444.75,
-  "total": 18882.21,
+  "total": 17122.62,
   "takt": {
    "godis": -24.44,
    "basen": -84.23
@@ -2036,36 +1892,36 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 2,
-     "datum": "2026-09-15"
+     "dagar": 7,
+     "datum": "2026-09-22"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 55,
-     "datum": "2026-11-27"
+     "dagar": 59,
+     "datum": "2026-12-03"
     },
     "total_100k": {
-     "dagar": 494,
-     "datum": "2028-08-03"
+     "dagar": 499,
+     "datum": "2028-08-10"
     },
     "total_1m": {
-     "dagar": 5436,
-     "datum": "2047-07-15"
+     "dagar": 5440,
+     "datum": "2047-07-19"
     }
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 8,
-     "datum": "2026-09-23"
+     "dagar": 28,
+     "datum": "2026-10-21"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 242,
-     "datum": "2027-08-17"
+     "dagar": 263,
+     "datum": "2027-09-15"
     },
     "total_100k": {
-     "dagar": 2208,
-     "datum": "2035-02-28"
+     "dagar": 2229,
+     "datum": "2035-03-29"
     },
     "total_1m": null
    },
@@ -2086,11 +1942,11 @@
    "basen": -220.32
   },
   "saldo": {
-   "godis": 9723.62,
-   "basen": 8516.02
+   "godis": 8890.13,
+   "basen": 7589.92
   },
   "svept": 444.75,
-  "total": 18684.39,
+  "total": 16924.8,
   "takt": {
    "godis": -22.01,
    "basen": -94.72
@@ -2120,43 +1976,43 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 3,
-     "datum": "2026-09-17"
+     "dagar": 11,
+     "datum": "2026-09-29"
     },
     "breakeven_basen": {
-     "dagar": 81,
-     "datum": "2027-01-05"
+     "dagar": 131,
+     "datum": "2027-03-16"
     },
     "hink_10k": {
-     "dagar": 90,
-     "datum": "2027-01-18"
+     "dagar": 99,
+     "datum": "2027-01-29"
     },
     "total_100k": {
-     "dagar": 642,
-     "datum": "2029-02-28"
+     "dagar": 656,
+     "datum": "2029-03-20"
     },
     "total_1m": {
-     "dagar": 7739,
-     "datum": "2056-05-12"
+     "dagar": 7753,
+     "datum": "2056-06-01"
     }
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 3,
-     "datum": "2026-09-17"
+     "dagar": 10,
+     "datum": "2026-09-28"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 84,
-     "datum": "2027-01-08"
+     "dagar": 91,
+     "datum": "2027-01-19"
     },
     "total_100k": {
-     "dagar": 765,
-     "datum": "2029-08-20"
+     "dagar": 772,
+     "datum": "2029-08-29"
     },
     "total_1m": {
-     "dagar": 8410,
-     "datum": "2058-12-09"
+     "dagar": 8418,
+     "datum": "2058-12-19"
     }
    },
    "1m": {
@@ -2176,11 +2032,11 @@
    "basen": -123.33
   },
   "saldo": {
-   "godis": 9276.46,
-   "basen": 8392.69
+   "godis": 8442.97,
+   "basen": 7466.59
   },
   "svept": 444.75,
-  "total": 18113.9,
+  "total": 16354.31,
   "takt": {
    "godis": -38.03,
    "basen": -100.6
@@ -2210,40 +2066,40 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 5,
-     "datum": "2026-09-22"
+     "dagar": 10,
+     "datum": "2026-09-29"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 61,
-     "datum": "2026-12-09"
+     "dagar": 66,
+     "datum": "2026-12-16"
     },
     "total_100k": {
-     "dagar": 498,
-     "datum": "2028-08-11"
+     "dagar": 509,
+     "datum": "2028-08-28"
     },
     "total_1m": {
-     "dagar": 5803,
-     "datum": "2048-12-11"
+     "dagar": 5808,
+     "datum": "2048-12-18"
     }
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 6,
-     "datum": "2026-09-23"
+     "dagar": 11,
+     "datum": "2026-09-30"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 73,
-     "datum": "2026-12-25"
+     "dagar": 78,
+     "datum": "2027-01-01"
     },
     "total_100k": {
-     "dagar": 634,
-     "datum": "2029-02-19"
+     "dagar": 640,
+     "datum": "2029-02-27"
     },
     "total_1m": {
-     "dagar": 6941,
-     "datum": "2053-04-23"
+     "dagar": 6948,
+     "datum": "2053-05-02"
     }
    },
    "1m": {
@@ -2263,11 +2119,11 @@
    "basen": -438.34
   },
   "saldo": {
-   "godis": 9650.37,
-   "basen": 7954.35
+   "godis": 8816.88,
+   "basen": 7028.25
   },
   "svept": 444.75,
-  "total": 18049.47,
+  "total": 16289.88,
   "takt": {
    "godis": -23.0,
    "basen": -125.42
@@ -2297,40 +2153,40 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 4,
-     "datum": "2026-09-22"
+     "dagar": 12,
+     "datum": "2026-10-02"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 100,
-     "datum": "2027-02-03"
+     "dagar": 108,
+     "datum": "2027-02-15"
     },
     "total_100k": {
-     "dagar": 901,
-     "datum": "2030-02-28"
+     "dagar": 909,
+     "datum": "2030-03-12"
     },
     "total_1m": {
-     "dagar": 9906,
-     "datum": "2064-09-04"
+     "dagar": 9914,
+     "datum": "2064-09-16"
     }
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 2,
-     "datum": "2026-09-18"
+     "dagar": 7,
+     "datum": "2026-09-25"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 57,
-     "datum": "2026-12-04"
+     "dagar": 62,
+     "datum": "2026-12-11"
     },
     "total_100k": {
-     "dagar": 514,
-     "datum": "2028-09-05"
+     "dagar": 519,
+     "datum": "2028-09-12"
     },
     "total_1m": {
-     "dagar": 5648,
-     "datum": "2048-05-11"
+     "dagar": 5653,
+     "datum": "2048-05-18"
     }
    },
    "1m": {
@@ -2350,11 +2206,11 @@
    "basen": 4.26
   },
   "saldo": {
-   "godis": 9649.34,
-   "basen": 7958.61
+   "godis": 8815.85,
+   "basen": 7032.51
   },
   "svept": 444.75,
-  "total": 18052.7,
+  "total": 16293.11,
   "takt": {
    "godis": -23.36,
    "basen": -124.46
@@ -2384,37 +2240,37 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 6,
-     "datum": "2026-09-25"
+     "dagar": 19,
+     "datum": "2026-10-14"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 155,
-     "datum": "2027-04-22"
+     "dagar": 168,
+     "datum": "2027-05-11"
     },
     "total_100k": {
-     "dagar": 1408,
-     "datum": "2032-02-10"
+     "dagar": 1422,
+     "datum": "2032-03-01"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 2,
-     "datum": "2026-09-21"
+     "dagar": 7,
+     "datum": "2026-09-28"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 52,
-     "datum": "2026-11-30"
+     "dagar": 56,
+     "datum": "2026-12-04"
     },
     "total_100k": {
-     "dagar": 465,
-     "datum": "2028-06-29"
+     "dagar": 470,
+     "datum": "2028-07-06"
     },
     "total_1m": {
-     "dagar": 5112,
-     "datum": "2046-04-23"
+     "dagar": 5117,
+     "datum": "2046-04-30"
     }
    },
    "1m": {
@@ -2434,11 +2290,11 @@
    "basen": -108.71
   },
   "saldo": {
-   "godis": 9435.9,
-   "basen": 7849.9
+   "godis": 8602.41,
+   "basen": 6923.8
   },
   "svept": 444.75,
-  "total": 17730.55,
+  "total": 15970.96,
   "takt": {
    "godis": -2.77,
    "basen": -104.88
@@ -2475,17 +2331,17 @@
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 9,
-     "datum": "2026-10-01"
+     "dagar": 22,
+     "datum": "2026-10-20"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 157,
-     "datum": "2027-04-27"
+     "dagar": 170,
+     "datum": "2027-05-14"
     },
     "total_100k": {
-     "dagar": 1399,
-     "datum": "2032-01-29"
+     "dagar": 1412,
+     "datum": "2032-02-17"
     },
     "total_1m": null
    },
@@ -2506,11 +2362,11 @@
    "basen": 105.73
   },
   "saldo": {
-   "godis": 9188.52,
-   "basen": 7955.63
+   "godis": 8355.03,
+   "basen": 7029.53
   },
   "svept": 444.75,
-  "total": 17588.9,
+  "total": 15829.31,
   "takt": {
    "godis": -37.84,
    "basen": -87.85
@@ -2547,8 +2403,8 @@
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 1251,
-     "datum": "2031-07-08"
+     "dagar": 2535,
+     "datum": "2036-06-09"
     },
     "breakeven_basen": null,
     "hink_10k": null,
@@ -2572,11 +2428,11 @@
    "basen": -72.33
   },
   "saldo": {
-   "godis": 9492.24,
-   "basen": 7883.3
+   "godis": 8658.75,
+   "basen": 6957.2
   },
   "svept": 444.75,
-  "total": 17820.29,
+  "total": 16060.7,
   "takt": {
    "godis": -7.14,
    "basen": -97.43
@@ -2606,37 +2462,37 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 12,
-     "datum": "2026-10-08"
+     "dagar": 32,
+     "datum": "2026-11-05"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 234,
-     "datum": "2027-08-16"
+     "dagar": 253,
+     "datum": "2027-09-10"
     },
     "total_100k": {
-     "dagar": 2089,
-     "datum": "2034-09-25"
+     "dagar": 2108,
+     "datum": "2034-10-20"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 5,
-     "datum": "2026-09-29"
+     "dagar": 13,
+     "datum": "2026-10-09"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 95,
-     "datum": "2027-02-02"
+     "dagar": 102,
+     "datum": "2027-02-11"
     },
     "total_100k": {
-     "dagar": 843,
-     "datum": "2029-12-14"
+     "dagar": 851,
+     "datum": "2029-12-26"
     },
     "total_1m": {
-     "dagar": 9261,
-     "datum": "2062-03-22"
+     "dagar": 9269,
+     "datum": "2062-04-03"
     }
    },
    "1m": {
@@ -2656,11 +2512,11 @@
    "basen": 259.92
   },
   "saldo": {
-   "godis": 9228.41,
-   "basen": 8143.22
+   "godis": 8394.92,
+   "basen": 7217.12
   },
   "svept": 444.75,
-  "total": 17816.38,
+  "total": 16056.79,
   "takt": {
    "godis": 1.03,
    "basen": -99.41
@@ -2668,14 +2524,11 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 752,
-    "datum": "2029-08-10"
+    "dagar": 1564,
+    "datum": "2032-09-21"
    },
    "breakeven_basen": null,
-   "hink_10k": {
-    "dagar": 10059,
-    "datum": "2065-04-14"
-   },
+   "hink_10k": null,
    "total_100k": null,
    "total_1m": null
   },
@@ -2697,42 +2550,39 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 50,
-     "datum": "2026-12-02"
+     "dagar": 74,
+     "datum": "2027-01-05"
     },
     "hink_10k": {
-     "dagar": 303,
-     "datum": "2027-11-22"
+     "dagar": 327,
+     "datum": "2027-12-24"
     },
     "total_100k": {
-     "dagar": 2422,
-     "datum": "2036-01-04"
+     "dagar": 2446,
+     "datum": "2036-02-07"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 100,
-     "datum": "2027-02-10"
+     "dagar": 207,
+     "datum": "2027-07-09"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 1328,
-     "datum": "2031-10-27"
+     "dagar": 1435,
+     "datum": "2032-03-24"
     },
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 752,
-     "datum": "2029-08-10"
+     "dagar": 1564,
+     "datum": "2032-09-21"
     },
     "breakeven_basen": null,
-    "hink_10k": {
-     "dagar": 10059,
-     "datum": "2065-04-14"
-    },
+    "hink_10k": null,
     "total_100k": null,
     "total_1m": null
    }
@@ -2746,11 +2596,11 @@
    "basen": -126.43
   },
   "saldo": {
-   "godis": 9599.42,
-   "basen": 8016.79
+   "godis": 8765.93,
+   "basen": 7090.69
   },
   "svept": 444.75,
-  "total": 18060.96,
+  "total": 16301.37,
   "takt": {
    "godis": 11.29,
    "basen": -86.08
@@ -2758,17 +2608,17 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 36,
-    "datum": "2026-11-13"
+    "dagar": 110,
+    "datum": "2027-02-25"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 882,
-    "datum": "2030-02-11"
+    "dagar": 956,
+    "datum": "2030-05-24"
    },
    "total_100k": {
-    "dagar": 7973,
-    "datum": "2057-04-17"
+    "dagar": 8044,
+    "datum": "2057-07-25"
    },
    "total_1m": null
   },
@@ -2790,48 +2640,48 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 171,
-     "datum": "2027-05-21"
+     "dagar": 251,
+     "datum": "2027-09-10"
     },
     "hink_10k": {
-     "dagar": 992,
-     "datum": "2030-07-15"
+     "dagar": 1072,
+     "datum": "2030-11-04"
     },
     "total_100k": {
-     "dagar": 7868,
-     "datum": "2056-11-21"
+     "dagar": 7947,
+     "datum": "2057-03-12"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 15,
-     "datum": "2026-10-15"
+     "dagar": 46,
+     "datum": "2026-11-27"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 369,
-     "datum": "2028-02-23"
+     "dagar": 400,
+     "datum": "2028-04-06"
     },
     "total_100k": {
-     "dagar": 3336,
-     "datum": "2039-07-08"
+     "dagar": 3366,
+     "datum": "2039-08-19"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 36,
-     "datum": "2026-11-13"
+     "dagar": 110,
+     "datum": "2027-02-25"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 882,
-     "datum": "2030-02-11"
+     "dagar": 956,
+     "datum": "2030-05-24"
     },
     "total_100k": {
-     "dagar": 7973,
-     "datum": "2057-04-17"
+     "dagar": 8044,
+     "datum": "2057-07-25"
     },
     "total_1m": null
    }
@@ -2845,11 +2695,11 @@
    "basen": 106.62
   },
   "saldo": {
-   "godis": 9699.96,
-   "basen": 8123.41
+   "godis": 8866.47,
+   "basen": 7197.31
   },
   "svept": 444.75,
-  "total": 18268.12,
+  "total": 16508.53,
   "takt": {
    "godis": 25.19,
    "basen": -95.46
@@ -2857,17 +2707,17 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 12,
-    "datum": "2026-10-13"
+    "dagar": 45,
+    "datum": "2026-11-27"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 392,
-    "datum": "2028-03-28"
+    "dagar": 425,
+    "datum": "2028-05-12"
    },
    "total_100k": {
-    "dagar": 3571,
-    "datum": "2040-06-04"
+    "dagar": 3603,
+    "datum": "2040-07-18"
    },
    "total_1m": null
   },
@@ -2888,24 +2738,24 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 6,
-     "datum": "2026-10-05"
+     "dagar": 22,
+     "datum": "2026-10-27"
     },
     "breakeven_basen": {
-     "dagar": 35,
-     "datum": "2026-11-13"
+     "dagar": 52,
+     "datum": "2026-12-08"
     },
     "hink_10k": {
-     "dagar": 110,
-     "datum": "2027-02-26"
+     "dagar": 126,
+     "datum": "2027-03-22"
     },
     "total_100k": {
-     "dagar": 761,
-     "datum": "2029-08-27"
+     "dagar": 777,
+     "datum": "2029-09-18"
     },
     "total_1m": {
-     "dagar": 9132,
-     "datum": "2061-09-27"
+     "dagar": 9148,
+     "datum": "2061-10-19"
     }
    },
    "2v": {
@@ -2917,17 +2767,17 @@
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 12,
-     "datum": "2026-10-13"
+     "dagar": 45,
+     "datum": "2026-11-27"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 392,
-     "datum": "2028-03-28"
+     "dagar": 425,
+     "datum": "2028-05-12"
     },
     "total_100k": {
-     "dagar": 3571,
-     "datum": "2040-06-04"
+     "dagar": 3603,
+     "datum": "2040-07-18"
     },
     "total_1m": null
    }
@@ -2941,11 +2791,11 @@
    "basen": 13.6
   },
   "saldo": {
-   "godis": 9389.32,
-   "basen": 8137.01
+   "godis": 8555.83,
+   "basen": 7210.91
   },
   "svept": 444.75,
-  "total": 17971.08,
+  "total": 16211.49,
   "takt": {
    "godis": 4.56,
    "basen": -102.77
@@ -2953,13 +2803,13 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 134,
-    "datum": "2027-04-02"
+    "dagar": 317,
+    "datum": "2027-12-15"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 2228,
-    "datum": "2035-04-12"
+    "dagar": 2411,
+    "datum": "2035-12-25"
    },
    "total_100k": null,
    "total_1m": null
@@ -2981,20 +2831,20 @@
   "malF": {
    "1v": {
     "breakeven_godis": {
-     "dagar": 16,
-     "datum": "2026-10-20"
+     "dagar": 36,
+     "datum": "2026-11-17"
     },
     "breakeven_basen": {
-     "dagar": 52,
-     "datum": "2026-12-09"
+     "dagar": 77,
+     "datum": "2027-01-13"
     },
     "hink_10k": {
-     "dagar": 158,
-     "datum": "2027-05-06"
+     "dagar": 181,
+     "datum": "2027-06-08"
     },
     "total_100k": {
-     "dagar": 1074,
-     "datum": "2030-11-08"
+     "dagar": 1097,
+     "datum": "2030-12-11"
     },
     "total_1m": null
    },
@@ -3007,13 +2857,13 @@
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 134,
-     "datum": "2027-04-02"
+     "dagar": 317,
+     "datum": "2027-12-15"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 2228,
-     "datum": "2035-04-12"
+     "dagar": 2411,
+     "datum": "2035-12-25"
     },
     "total_100k": null,
     "total_1m": null
@@ -3028,11 +2878,11 @@
    "basen": 62.82
   },
   "saldo": {
-   "godis": 9305.04,
-   "basen": 8199.83
+   "godis": 8471.55,
+   "basen": 7273.73
   },
   "svept": 444.75,
-  "total": 17949.62,
+  "total": 16190.03,
   "takt": {
    "godis": 36.12,
    "basen": -102.35
@@ -3040,17 +2890,17 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 20,
-    "datum": "2026-10-27"
+    "dagar": 43,
+    "datum": "2026-11-27"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 284,
-    "datum": "2027-11-01"
+    "dagar": 307,
+    "datum": "2027-12-02"
    },
    "total_100k": {
-    "dagar": 2502,
-    "datum": "2036-05-01"
+    "dagar": 2525,
+    "datum": "2036-06-03"
    },
    "total_1m": null
   },
@@ -3072,45 +2922,45 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 29,
-     "datum": "2026-11-09"
+     "dagar": 44,
+     "datum": "2026-11-30"
     },
     "hink_10k": {
-     "dagar": 180,
-     "datum": "2027-06-08"
+     "dagar": 195,
+     "datum": "2027-06-29"
     },
     "total_100k": {
-     "dagar": 1444,
-     "datum": "2032-04-12"
+     "dagar": 1459,
+     "datum": "2032-05-03"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": {
-     "dagar": 244,
-     "datum": "2027-09-06"
+     "dagar": 535,
+     "datum": "2028-10-17"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 3587,
-     "datum": "2040-06-28"
+     "dagar": 3879,
+     "datum": "2041-08-12"
     },
     "total_100k": null,
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 20,
-     "datum": "2026-10-27"
+     "dagar": 43,
+     "datum": "2026-11-27"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 284,
-     "datum": "2027-11-01"
+     "dagar": 307,
+     "datum": "2027-12-02"
     },
     "total_100k": {
-     "dagar": 2502,
-     "datum": "2036-05-01"
+     "dagar": 2525,
+     "datum": "2036-06-03"
     },
     "total_1m": null
    }
@@ -3124,11 +2974,11 @@
    "basen": 43.03
   },
   "saldo": {
-   "godis": 8775.05,
-   "basen": 8242.86
+   "godis": 7941.56,
+   "basen": 7316.76
   },
   "svept": 444.75,
-  "total": 17462.66,
+  "total": 15703.07,
   "takt": {
    "godis": 44.07,
    "basen": -110.21
@@ -3136,17 +2986,17 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 28,
-    "datum": "2026-11-09"
+    "dagar": 47,
+    "datum": "2026-12-04"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 245,
-    "datum": "2027-09-08"
+    "dagar": 264,
+    "datum": "2027-10-05"
    },
    "total_100k": {
-    "dagar": 2061,
-    "datum": "2034-08-24"
+    "dagar": 2081,
+    "datum": "2034-09-21"
    },
    "total_1m": null
   },
@@ -3168,48 +3018,48 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 89,
-     "datum": "2027-02-02"
+     "dagar": 135,
+     "datum": "2027-04-07"
     },
     "hink_10k": {
-     "dagar": 568,
-     "datum": "2028-12-04"
+     "dagar": 615,
+     "datum": "2029-02-07"
     },
     "total_100k": {
-     "dagar": 4584,
-     "datum": "2044-04-26"
+     "dagar": 4631,
+     "datum": "2044-06-30"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 61,
-     "datum": "2026-12-24"
+     "dagar": 94,
+     "datum": "2027-02-09"
     },
     "hink_10k": {
-     "dagar": 393,
-     "datum": "2028-04-03"
+     "dagar": 425,
+     "datum": "2028-05-17"
     },
     "total_100k": {
-     "dagar": 3168,
-     "datum": "2038-11-22"
+     "dagar": 3198,
+     "datum": "2039-01-03"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 28,
-     "datum": "2026-11-09"
+     "dagar": 47,
+     "datum": "2026-12-04"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 245,
-     "datum": "2027-09-08"
+     "dagar": 264,
+     "datum": "2027-10-05"
     },
     "total_100k": {
-     "dagar": 2061,
-     "datum": "2034-08-24"
+     "dagar": 2081,
+     "datum": "2034-09-21"
     },
     "total_1m": null
    }
@@ -3223,11 +3073,11 @@
    "basen": 16.75
   },
   "saldo": {
-   "godis": 8878.13,
-   "basen": 8259.61
+   "godis": 8044.64,
+   "basen": 7333.51
   },
   "svept": 444.75,
-  "total": 17582.49,
+  "total": 15822.9,
   "takt": {
    "godis": 46.7,
    "basen": -117.67
@@ -3235,17 +3085,17 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 25,
-    "datum": "2026-11-05"
+    "dagar": 42,
+    "datum": "2026-11-30"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 229,
-    "datum": "2027-08-18"
+    "dagar": 247,
+    "datum": "2027-09-13"
    },
    "total_100k": {
-    "dagar": 1944,
-    "datum": "2034-03-15"
+    "dagar": 1962,
+    "datum": "2034-04-10"
    },
    "total_1m": null
   },
@@ -3267,48 +3117,48 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 36,
-     "datum": "2026-11-20"
+     "dagar": 55,
+     "datum": "2026-12-17"
     },
     "hink_10k": {
-     "dagar": 233,
-     "datum": "2027-08-24"
+     "dagar": 252,
+     "datum": "2027-09-20"
     },
     "total_100k": {
-     "dagar": 1882,
-     "datum": "2033-12-19"
+     "dagar": 1900,
+     "datum": "2034-01-12"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 58,
-     "datum": "2026-12-22"
+     "dagar": 89,
+     "datum": "2027-02-03"
     },
     "hink_10k": {
-     "dagar": 376,
-     "datum": "2028-03-10"
+     "dagar": 407,
+     "datum": "2028-04-24"
     },
     "total_100k": {
-     "dagar": 3036,
-     "datum": "2038-05-21"
+     "dagar": 3066,
+     "datum": "2038-07-02"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 25,
-     "datum": "2026-11-05"
+     "dagar": 42,
+     "datum": "2026-11-30"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 229,
-     "datum": "2027-08-18"
+     "dagar": 247,
+     "datum": "2027-09-13"
     },
     "total_100k": {
-     "dagar": 1944,
-     "datum": "2034-03-15"
+     "dagar": 1962,
+     "datum": "2034-04-10"
     },
     "total_1m": null
    }
@@ -3322,11 +3172,11 @@
    "basen": 232.18
   },
   "saldo": {
-   "godis": 8866.54,
-   "basen": 8491.79
+   "godis": 8033.05,
+   "basen": 7565.69
   },
   "svept": 444.75,
-  "total": 17803.08,
+  "total": 16043.49,
   "takt": {
    "godis": 54.95,
    "basen": -110.61
@@ -3334,17 +3184,17 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 21,
-    "datum": "2026-11-02"
+    "dagar": 36,
+    "datum": "2026-11-23"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 195,
-    "datum": "2027-07-02"
+    "dagar": 210,
+    "datum": "2027-07-23"
    },
    "total_100k": {
-    "dagar": 1651,
-    "datum": "2033-01-31"
+    "dagar": 1667,
+    "datum": "2033-02-22"
    },
    "total_1m": null
   },
@@ -3366,48 +3216,48 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 21,
-     "datum": "2026-11-02"
+     "dagar": 34,
+     "datum": "2026-11-19"
     },
     "hink_10k": {
-     "dagar": 151,
-     "datum": "2027-05-03"
+     "dagar": 163,
+     "datum": "2027-05-19"
     },
     "total_100k": {
-     "dagar": 1238,
-     "datum": "2031-07-02"
+     "dagar": 1251,
+     "datum": "2031-07-21"
     },
     "total_1m": null
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 24,
-     "datum": "2026-11-05"
+     "dagar": 38,
+     "datum": "2026-11-25"
     },
     "hink_10k": {
-     "dagar": 173,
-     "datum": "2027-06-02"
+     "dagar": 187,
+     "datum": "2027-06-22"
     },
     "total_100k": {
-     "dagar": 1419,
-     "datum": "2032-03-11"
+     "dagar": 1434,
+     "datum": "2032-04-01"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 21,
-     "datum": "2026-11-02"
+     "dagar": 36,
+     "datum": "2026-11-23"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 195,
-     "datum": "2027-07-02"
+     "dagar": 210,
+     "datum": "2027-07-23"
     },
     "total_100k": {
-     "dagar": 1651,
-     "datum": "2033-01-31"
+     "dagar": 1667,
+     "datum": "2033-02-22"
     },
     "total_1m": null
    }
@@ -3421,11 +3271,11 @@
    "basen": 318.79
   },
   "saldo": {
-   "godis": 8817.43,
-   "basen": 8810.58
+   "godis": 7983.94,
+   "basen": 7884.48
   },
   "svept": 444.75,
-  "total": 18072.76,
+  "total": 16313.17,
   "takt": {
    "godis": 1.28,
    "basen": -100.74
@@ -3433,13 +3283,13 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 922,
-    "datum": "2030-04-17"
+    "dagar": 1572,
+    "datum": "2032-10-13"
    },
    "breakeven_basen": null,
    "hink_10k": {
-    "dagar": 8371,
-    "datum": "2058-11-05"
+    "dagar": 9020,
+    "datum": "2061-05-02"
    },
    "total_100k": null,
    "total_1m": null
@@ -3462,47 +3312,47 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 9,
-     "datum": "2026-10-16"
+     "dagar": 16,
+     "datum": "2026-10-27"
     },
     "hink_10k": {
-     "dagar": 80,
-     "datum": "2027-01-25"
+     "dagar": 87,
+     "datum": "2027-02-03"
     },
     "total_100k": {
-     "dagar": 675,
-     "datum": "2029-05-07"
+     "dagar": 681,
+     "datum": "2029-05-15"
     },
     "total_1m": {
-     "dagar": 7356,
-     "datum": "2054-12-15"
+     "dagar": 7362,
+     "datum": "2054-12-23"
     }
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 14,
-     "datum": "2026-10-23"
+     "dagar": 25,
+     "datum": "2026-11-09"
     },
     "hink_10k": {
-     "dagar": 126,
-     "datum": "2027-03-30"
+     "dagar": 137,
+     "datum": "2027-04-14"
     },
     "total_100k": {
-     "dagar": 1062,
-     "datum": "2030-10-30"
+     "dagar": 1073,
+     "datum": "2030-11-14"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 922,
-     "datum": "2030-04-17"
+     "dagar": 1572,
+     "datum": "2032-10-13"
     },
     "breakeven_basen": null,
     "hink_10k": {
-     "dagar": 8371,
-     "datum": "2058-11-05"
+     "dagar": 9020,
+     "datum": "2061-05-02"
     },
     "total_100k": null,
     "total_1m": null
@@ -3517,11 +3367,11 @@
    "basen": 54.18
   },
   "saldo": {
-   "godis": 8938.68,
-   "basen": 8864.76
+   "godis": 8105.19,
+   "basen": 7938.66
   },
   "svept": 444.75,
-  "total": 18248.19,
+  "total": 16488.6,
   "takt": {
    "godis": -11.59,
    "basen": 21.01
@@ -3530,16 +3380,16 @@
   "mal": {
    "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 55,
-    "datum": "2026-12-22"
+    "dagar": 99,
+    "datum": "2027-02-22"
    },
    "hink_10k": {
-    "dagar": 509,
-    "datum": "2028-09-18"
+    "dagar": 553,
+    "datum": "2028-11-17"
    },
    "total_100k": {
-    "dagar": 4318,
-    "datum": "2043-04-24"
+    "dagar": 4362,
+    "datum": "2043-06-25"
    },
    "total_1m": null
   },
@@ -3561,51 +3411,51 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 9,
-     "datum": "2026-10-19"
+     "dagar": 16,
+     "datum": "2026-10-28"
     },
     "hink_10k": {
-     "dagar": 81,
-     "datum": "2027-01-27"
+     "dagar": 88,
+     "datum": "2027-02-05"
     },
     "total_100k": {
-     "dagar": 682,
-     "datum": "2029-05-17"
+     "dagar": 690,
+     "datum": "2029-05-29"
     },
     "total_1m": {
-     "dagar": 7450,
-     "datum": "2055-04-27"
+     "dagar": 7457,
+     "datum": "2055-05-06"
     }
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 12,
-     "datum": "2026-10-22"
+     "dagar": 22,
+     "datum": "2026-11-05"
     },
     "hink_10k": {
-     "dagar": 109,
-     "datum": "2027-03-08"
+     "dagar": 119,
+     "datum": "2027-03-22"
     },
     "total_100k": {
-     "dagar": 925,
-     "datum": "2030-04-23"
+     "dagar": 934,
+     "datum": "2030-05-06"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 55,
-     "datum": "2026-12-22"
+     "dagar": 99,
+     "datum": "2027-02-22"
     },
     "hink_10k": {
-     "dagar": 509,
-     "datum": "2028-09-18"
+     "dagar": 553,
+     "datum": "2028-11-17"
     },
     "total_100k": {
-     "dagar": 4318,
-     "datum": "2043-04-24"
+     "dagar": 4362,
+     "datum": "2043-06-25"
     },
     "total_1m": null
    }
@@ -3619,11 +3469,11 @@
    "basen": -106.14
   },
   "saldo": {
-   "godis": 8602.98,
-   "basen": 8758.62
+   "godis": 7769.49,
+   "basen": 7832.52
   },
   "svept": 444.75,
-  "total": 17806.35,
+  "total": 16046.76,
   "takt": {
    "godis": 8.56,
    "basen": 15.95
@@ -3631,20 +3481,20 @@
   "fonster": 21,
   "mal": {
    "breakeven_godis": {
-    "dagar": 164,
-    "datum": "2027-05-25"
+    "dagar": 261,
+    "datum": "2027-10-07"
    },
    "breakeven_basen": {
-    "dagar": 78,
-    "datum": "2027-01-25"
+    "dagar": 136,
+    "datum": "2027-04-15"
    },
    "hink_10k": {
-    "dagar": 498,
-    "datum": "2028-09-04"
+    "dagar": 570,
+    "datum": "2028-12-13"
    },
    "total_100k": {
-    "dagar": 3353,
-    "datum": "2039-08-15"
+    "dagar": 3425,
+    "datum": "2039-11-23"
    },
    "total_1m": null
   },
@@ -3666,54 +3516,54 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 13,
-     "datum": "2026-10-26"
+     "dagar": 22,
+     "datum": "2026-11-06"
     },
     "hink_10k": {
-     "dagar": 105,
-     "datum": "2027-03-03"
+     "dagar": 114,
+     "datum": "2027-03-16"
     },
     "total_100k": {
-     "dagar": 881,
-     "datum": "2030-02-21"
+     "dagar": 890,
+     "datum": "2030-03-06"
     },
     "total_1m": {
-     "dagar": 9606,
-     "datum": "2063-08-02"
+     "dagar": 9615,
+     "datum": "2063-08-15"
     }
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 21,
-     "datum": "2026-11-05"
+     "dagar": 36,
+     "datum": "2026-11-26"
     },
     "hink_10k": {
-     "dagar": 176,
-     "datum": "2027-06-10"
+     "dagar": 191,
+     "datum": "2027-07-01"
     },
     "total_100k": {
-     "dagar": 1476,
-     "datum": "2032-06-03"
+     "dagar": 1492,
+     "datum": "2032-06-25"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": {
-     "dagar": 164,
-     "datum": "2027-05-25"
+     "dagar": 261,
+     "datum": "2027-10-07"
     },
     "breakeven_basen": {
-     "dagar": 78,
-     "datum": "2027-01-25"
+     "dagar": 136,
+     "datum": "2027-04-15"
     },
     "hink_10k": {
-     "dagar": 498,
-     "datum": "2028-09-04"
+     "dagar": 570,
+     "datum": "2028-12-13"
     },
     "total_100k": {
-     "dagar": 3353,
-     "datum": "2039-08-15"
+     "dagar": 3425,
+     "datum": "2039-11-23"
     },
     "total_1m": null
    }
@@ -3727,11 +3577,11 @@
    "basen": 57.04
   },
   "saldo": {
-   "godis": 8378.06,
-   "basen": 8815.66
+   "godis": 7544.57,
+   "basen": 7889.56
   },
   "svept": 444.75,
-  "total": 17638.47,
+  "total": 15878.88,
   "takt": {
    "godis": -36.79,
    "basen": 16.42
@@ -3740,16 +3590,16 @@
   "mal": {
    "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 73,
-    "datum": "2027-01-19"
+    "dagar": 129,
+    "datum": "2027-04-07"
    },
    "hink_10k": {
-    "dagar": 654,
-    "datum": "2029-04-11"
+    "dagar": 711,
+    "datum": "2029-06-29"
    },
    "total_100k": {
-    "dagar": 5526,
-    "datum": "2047-12-13"
+    "dagar": 5584,
+    "datum": "2048-03-04"
    },
    "total_1m": null
   },
@@ -3771,51 +3621,51 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 11,
-     "datum": "2026-10-23"
+     "dagar": 19,
+     "datum": "2026-11-04"
     },
     "hink_10k": {
-     "dagar": 97,
-     "datum": "2027-02-22"
+     "dagar": 105,
+     "datum": "2027-03-04"
     },
     "total_100k": {
-     "dagar": 817,
-     "datum": "2029-11-26"
+     "dagar": 825,
+     "datum": "2029-12-06"
     },
     "total_1m": {
-     "dagar": 8909,
-     "datum": "2060-12-01"
+     "dagar": 8918,
+     "datum": "2060-12-14"
     }
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 15,
-     "datum": "2026-10-29"
+     "dagar": 27,
+     "datum": "2026-11-16"
     },
     "hink_10k": {
-     "dagar": 135,
-     "datum": "2027-04-15"
+     "dagar": 147,
+     "datum": "2027-05-03"
     },
     "total_100k": {
-     "dagar": 1137,
-     "datum": "2031-02-17"
+     "dagar": 1148,
+     "datum": "2031-03-04"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 73,
-     "datum": "2027-01-19"
+     "dagar": 129,
+     "datum": "2027-04-07"
     },
     "hink_10k": {
-     "dagar": 654,
-     "datum": "2029-04-11"
+     "dagar": 711,
+     "datum": "2029-06-29"
     },
     "total_100k": {
-     "dagar": 5526,
-     "datum": "2047-12-13"
+     "dagar": 5584,
+     "datum": "2048-03-04"
     },
     "total_1m": null
    }
@@ -3829,11 +3679,11 @@
    "basen": 243.64
   },
   "saldo": {
-   "godis": 8517.5,
-   "basen": 9059.3
+   "godis": 7684.01,
+   "basen": 8133.2
   },
   "svept": 444.75,
-  "total": 18021.55,
+  "total": 16261.96,
   "takt": {
    "godis": -38.67,
    "basen": 3.28
@@ -3842,12 +3692,12 @@
   "mal": {
    "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 287,
-    "datum": "2027-11-16"
+    "dagar": 569,
+    "datum": "2028-12-14"
    },
    "hink_10k": {
-    "dagar": 3199,
-    "datum": "2039-01-13"
+    "dagar": 3481,
+    "datum": "2040-02-13"
    },
    "total_100k": null,
    "total_1m": null
@@ -3870,47 +3720,47 @@
    "1v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 9,
-     "datum": "2026-10-22"
+     "dagar": 17,
+     "datum": "2026-11-03"
     },
     "hink_10k": {
-     "dagar": 93,
-     "datum": "2027-02-17"
+     "dagar": 101,
+     "datum": "2027-03-01"
     },
     "total_100k": {
-     "dagar": 798,
-     "datum": "2029-10-31"
+     "dagar": 807,
+     "datum": "2029-11-13"
     },
     "total_1m": {
-     "dagar": 8728,
-     "datum": "2060-03-24"
+     "dagar": 8736,
+     "datum": "2060-04-05"
     }
    },
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 11,
-     "datum": "2026-10-26"
+     "dagar": 20,
+     "datum": "2026-11-06"
     },
     "hink_10k": {
-     "dagar": 113,
-     "datum": "2027-03-17"
+     "dagar": 123,
+     "datum": "2027-03-31"
     },
     "total_100k": {
-     "dagar": 969,
-     "datum": "2030-06-27"
+     "dagar": 977,
+     "datum": "2030-07-09"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 287,
-     "datum": "2027-11-16"
+     "dagar": 569,
+     "datum": "2028-12-14"
     },
     "hink_10k": {
-     "dagar": 3199,
-     "datum": "2039-01-13"
+     "dagar": 3481,
+     "datum": "2040-02-13"
     },
     "total_100k": null,
     "total_1m": null
@@ -4319,11 +4169,11 @@
    "basen": -34.29
   },
   "saldo": {
-   "godis": 7723.52,
-   "basen": 8599.35
+   "godis": 6890.03,
+   "basen": 7673.25
   },
   "svept": 444.75,
-  "total": 16767.62,
+  "total": 15008.03,
   "takt": {
    "godis": -91.71,
    "basen": 30.51
@@ -4332,16 +4182,16 @@
   "mal": {
    "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 46,
-    "datum": "2026-12-21"
+    "dagar": 77,
+    "datum": "2027-02-02"
    },
    "hink_10k": {
-    "dagar": 360,
-    "datum": "2028-03-03"
+    "dagar": 390,
+    "datum": "2028-04-14"
    },
    "total_100k": {
-    "dagar": 2984,
-    "datum": "2038-03-25"
+    "dagar": 3015,
+    "datum": "2038-05-07"
    },
    "total_1m": null
   },
@@ -4370,32 +4220,32 @@
    "2v": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 131,
-     "datum": "2027-04-19"
+     "dagar": 217,
+     "datum": "2027-08-17"
     },
     "hink_10k": {
-     "dagar": 1019,
-     "datum": "2030-09-12"
+     "dagar": 1105,
+     "datum": "2031-01-10"
     },
     "total_100k": {
-     "dagar": 8461,
-     "datum": "2059-03-24"
+     "dagar": 8551,
+     "datum": "2059-07-28"
     },
     "total_1m": null
    },
    "1m": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 46,
-     "datum": "2026-12-21"
+     "dagar": 77,
+     "datum": "2027-02-02"
     },
     "hink_10k": {
-     "dagar": 360,
-     "datum": "2028-03-03"
+     "dagar": 390,
+     "datum": "2028-04-14"
     },
     "total_100k": {
-     "dagar": 2984,
-     "datum": "2038-03-25"
+     "dagar": 3015,
+     "datum": "2038-05-07"
     },
     "total_1m": null
    }
@@ -5065,11 +4915,11 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 7155.63,
-   "basen": 8599.35
+   "godis": 6322.14,
+   "basen": 7673.25
   },
   "svept": 444.75,
-  "total": 16199.73,
+  "total": 14440.14,
   "takt": {
    "godis": -77.12,
    "basen": 16.98
@@ -5078,16 +4928,16 @@
   "mal": {
    "breakeven_godis": null,
    "breakeven_basen": {
-    "dagar": 83,
-    "datum": "2027-02-23"
+    "dagar": 138,
+    "datum": "2027-05-11"
    },
    "hink_10k": {
-    "dagar": 646,
-    "datum": "2029-04-20"
+    "dagar": 700,
+    "datum": "2029-07-05"
    },
    "total_100k": {
-    "dagar": 5359,
-    "datum": "2047-05-15"
+    "dagar": 5413,
+    "datum": "2047-07-30"
    },
    "total_1m": null
   },
@@ -5123,16 +4973,16 @@
    "1m": {
     "breakeven_godis": null,
     "breakeven_basen": {
-     "dagar": 83,
-     "datum": "2027-02-23"
+     "dagar": 138,
+     "datum": "2027-05-11"
     },
     "hink_10k": {
-     "dagar": 646,
-     "datum": "2029-04-20"
+     "dagar": 700,
+     "datum": "2029-07-05"
     },
     "total_100k": {
-     "dagar": 5359,
-     "datum": "2047-05-15"
+     "dagar": 5413,
+     "datum": "2047-07-30"
     },
     "total_1m": null
    }
@@ -5767,11 +5617,11 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 7155.63,
-   "basen": 8599.35
+   "godis": 6322.14,
+   "basen": 7673.25
   },
   "svept": 444.75,
-  "total": 16199.73,
+  "total": 14440.14,
   "takt": {
    "godis": -58.75,
    "basen": -15.92
@@ -6150,11 +6000,11 @@
    "basen": 0.0
   },
   "saldo": {
-   "godis": 7155.63,
-   "basen": 8599.35
+   "godis": 6322.14,
+   "basen": 7673.25
   },
   "svept": 444.75,
-  "total": 16199.73,
+  "total": 14440.14,
   "takt": {
    "godis": -27.55,
    "basen": 0.0
@@ -6859,6 +6709,70 @@
   },
   "svept": 444.75,
   "total": 2379.76,
+  "takt": {
+   "godis": -129.8,
+   "basen": -176.65
+  },
+  "fonster": 21,
+  "mal": {
+   "breakeven_godis": null,
+   "breakeven_basen": null,
+   "hink_10k": null,
+   "total_100k": null,
+   "total_1m": null
+  },
+  "taktF": {
+   "1v": {
+    "godis": 0.0,
+    "basen": 0.0
+   },
+   "2v": {
+    "godis": 0.0,
+    "basen": 0.0
+   },
+   "1m": {
+    "godis": -129.8,
+    "basen": -176.65
+   }
+  },
+  "malF": {
+   "1v": {
+    "breakeven_godis": null,
+    "breakeven_basen": null,
+    "hink_10k": null,
+    "total_100k": null,
+    "total_1m": null
+   },
+   "2v": {
+    "breakeven_godis": null,
+    "breakeven_basen": null,
+    "hink_10k": null,
+    "total_100k": null,
+    "total_1m": null
+   },
+   "1m": {
+    "breakeven_godis": null,
+    "breakeven_basen": null,
+    "hink_10k": null,
+    "total_100k": null,
+    "total_1m": null
+   }
+  }
+ },
+ {
+  "datum": "2026-12-07",
+  "korning": "2026-12-08T05:04",
+  "resultat": {
+   "godis": 0.0,
+   "basen": 0.0
+  },
+  "saldo": {
+   "godis": 97.14,
+   "basen": 78.28,
+   "hink": 7.76
+  },
+  "svept": 444.75,
+  "total": 620.17,
   "takt": {
    "godis": -129.8,
    "basen": -176.65
