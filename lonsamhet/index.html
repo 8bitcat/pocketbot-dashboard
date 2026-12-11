@@ -268,7 +268,8 @@ summary:hover { color: var(--text); }
         <span class="dov">${klara} av 4 grindar klara</span>
       </div>
       <p class="lead">${(D.vinnare || []).length ? "Ett urval har bevisat sin kant: " + D.vinnare.map((v) => esc((K[v] || {}).namn || v)).join(", ") + "."
-        : `Ingen idé har ännu bevisat att den slår tur. Huvudprovet har samlat <b>${B.dagarMedAff ?? 0} av ${B.dagarKrav ?? 10}</b> handelsdagar — tidigaste dom <b>${datum(B.tidigast, true)}</b>, troligare runt jul. Det som avgör nu är tid och data, inte mer bygge.`}</p>
+        : `Ingen idé har ännu bevisat att den slår tur. Huvudprovet har samlat <b>${B.dagarMedAff ?? 0} av ${B.dagarKrav ?? 10}</b> handelsdagar — tidigaste dom <b>${datum(B.tidigast, true)}</b>, troligare runt jul. Det som avgör nu är tid och data, inte mer bygge.`}
+      ${D.slutprov ? `<br><b>Slutprovet (plan D)</b> — fyra nya vinklar framåt från ${datum(D.slutprov.fran, true)}, dom <b>${datum(D.slutprov.dom, true)}</b>. Klaras det inte stängs experimentet (regel 10 dec). Läge: ${esc(D.slutprov.beslut || "")}.` : ""}</p>
       <div class="grindar">${G.map((g) => `
         <div class="grind s-${g.status}">
           <span class="nr">GRIND ${g.nr}</span>
@@ -333,7 +334,7 @@ summary:hover { color: var(--text); }
       return `<div class="kand ${k.primar ? "primar" : ""}">
         <div><div class="namn">${esc(k.namn)}${k.primar ? ' <span class="svag" style="font-weight:400">· huvudprov</span>' : ""}</div><div class="beskr">${esc(k.beskr)} <span class="svag">Från ${datum(k.fran)}.</span></div></div>
         <div class="delta ${k.delta > (k.neutral ? 1.6 : 0) ? "pos" : k.delta < 0 ? "neg" : ""}">${k.delta == null ? "—" : tal(k.delta, 1)}<small>${k.neutral ? "kr/aff riktningsneutralt (krav > " + k.motNamn.replace("kostnaden ", "") + ")" : "kr/aff mot " + k.motNamn}</small></div>
-        <div style="display:grid;gap:5px">${matare(k.p, k.krav)}<span class="svag" style="font-size:12px">bevisgrad <span class="mono">${pct(k.p)}</span> · krav <span class="mono">${pct(k.krav)}</span></span></div>
+        <div style="display:grid;gap:5px">${matare(k.p, k.krav)}<span class="svag" style="font-size:12px">bevisgrad <span class="mono">${pct(k.p)}</span> · krav <span class="mono">${pct(k.krav)}</span>${k.minsta != null ? ` · minsta kant provet kan se på 10 dagar <span class="mono">${tal(k.minsta, 0)}</span> kr/aff` : ""}</span></div>
         <span class="chip c-${st[0]}">${st[1]}</span>
       </div>`;
     };
