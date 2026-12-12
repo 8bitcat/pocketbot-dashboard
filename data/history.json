@@ -7013,5 +7013,69 @@
     "total_1m": null
    }
   }
+ },
+ {
+  "datum": "2026-12-11",
+  "korning": "2026-12-12T05:00",
+  "resultat": {
+   "godis": 0.0,
+   "basen": 0.0
+  },
+  "saldo": {
+   "godis": 97.14,
+   "basen": 78.28,
+   "hink": 7.76
+  },
+  "svept": 444.75,
+  "total": 620.17,
+  "takt": {
+   "godis": -129.8,
+   "basen": -176.65
+  },
+  "fonster": 21,
+  "mal": {
+   "breakeven_godis": null,
+   "breakeven_basen": null,
+   "hink_10k": null,
+   "total_100k": null,
+   "total_1m": null
+  },
+  "taktF": {
+   "1v": {
+    "godis": 0.0,
+    "basen": 0.0
+   },
+   "2v": {
+    "godis": 0.0,
+    "basen": 0.0
+   },
+   "1m": {
+    "godis": -129.8,
+    "basen": -176.65
+   }
+  },
+  "malF": {
+   "1v": {
+    "breakeven_godis": null,
+    "breakeven_basen": null,
+    "hink_10k": null,
+    "total_100k": null,
+    "total_1m": null
+   },
+   "2v": {
+    "breakeven_godis": null,
+    "breakeven_basen": null,
+    "hink_10k": null,
+    "total_100k": null,
+    "total_1m": null
+   },
+   "1m": {
+    "breakeven_godis": null,
+    "breakeven_basen": null,
+    "hink_10k": null,
+    "total_100k": null,
+    "total_1m": null
+   }
+  }
  }
 ]
